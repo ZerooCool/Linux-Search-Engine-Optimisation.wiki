@@ -30,7 +30,7 @@ Importer l'image avec la commande : docker load -i /home/seo/lamp-mysql-php5-cur
 Voir toutes les images disponibles avec la commande : docker images<br/>
 
 REPOSITORY | TAG | IMAGE ID | CREATED | SIZE<br/>
-<none> | <none> | c1d0dc8367a4 | 11 days ago | 787MB
+none | none | c1d0dc8367a4 | 11 days ago | 787MB
 
 docker run -d -p 80:80 -p 3306:3306 8d876406448a<br/><br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur LAMP.
