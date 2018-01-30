@@ -1,8 +1,9 @@
 # Utiliser Docker
 ## Mise en place du serveur LAMP (PHP5)
+Utilisation de la distribution Ubuntu 14.04.5 LTS \n \l avec l'image Docker tutum/lamp<br/>
 Importer l'image avec la commande : `docker pull tutum/lamp`<br/>
 Démarrer LAMP : `docker run -d -p 80:80 -p 3306:3306 tutum/lamp`<br/>
-Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>
+Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/><br/>
 Tutoriel Docker sur le wiki de Vision du web : [Installer une image Docker LAMP](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux#Installer_une_image_Docker_lamp)
 
 Inutile de reproduire l'import de l'image tutum/lamp<br/>
