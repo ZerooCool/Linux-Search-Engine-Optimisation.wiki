@@ -22,7 +22,8 @@ On supprime tous les conteneurs existant avec la commande : docker rm $(docker p
 # Importer la sauvegarde locale de l'image
 L'image est basée sur tutum/lamp avec PHP5 et comprend également cURL qui a été ajouté.<br/>
 Le chemin de l'image sur la machine virtuelle : /home/seo/lamp-mysql-php5-curl.tar<br/>
-Importer l'image avec la commande : docker load -i /home/seo/lamp-mysql-php5-curl.tar<br/><br/>
+Importer l'image avec la commande : docker load -i /home/seo/lamp-mysql-php5-curl.tar<br/>La console affiche le message suivant : Loaded image ID: sha256:c1d0dc8367a439adae33c00ccb0bed8e2411e8b1e61f9a2e35ca278a32644bb0
+<br/><br/>
 En cas de mauvaise manipulation, supprimer les conteneurs, puis, réimporter l'image.<br/>
 
 ## Se connecter à l'image
