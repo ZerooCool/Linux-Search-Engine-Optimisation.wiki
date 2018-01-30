@@ -60,11 +60,9 @@ Les fichiers du site par défaut une fois connecté à l'image Docker : cd /var/
 Lister les fichiers : ls<br/><br/>
 Ajouter maintenant les scripts php nécessaires.<br/><br/>
 Tester si cURL est bien activé avec un script PHP.<br/>
-<nowiki>
-<?php
-echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'
-?>
-</nowiki>
+`<?php`
+`echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'`
+`?>`
 
 ## Sauvegarde de l'image Docker modifiée
 Commiter le conteneur Docker LAMP (PHP5) et cURL pour générer un état à sauvegarder.<br/>
