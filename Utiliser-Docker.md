@@ -30,8 +30,8 @@ Voir toutes les images disponibles avec la commande : docker images<br/>
 docker run -d -p 80:80 -p 3306:3306 8d876406448a<br/><br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur LAMP.
 
-## Entrer dans le shell de l'image avec l'id de status du conteneur
-Voir tous les conteneurs démarrés et les ids associées avec la commande : docker ps<br/>
+## Entrer dans le shell de l'image
+Voir tous les conteneurs démarrés et les ids de status associés avec la commande : docker ps<br/>
 docker exec -it 8d876406448a bash<br/>
 Mise à jour de l'image Docker LAMP curl : update upgrade<br/>
 Installation du paquet php5-curl
