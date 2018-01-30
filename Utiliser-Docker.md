@@ -5,7 +5,7 @@ Démarrer lamp : docker run -d -p 80:80 -p 3306:3306 tutum/lamp<br/>
 Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>
 Tutoriel Docker sur le wiki de Vision du web : [Installer une image Docker Lamp](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux#Installer_une_image_Docker_lamp)
 
-Inutile de reproduire l'import de l'image tutum/lamp
+Inutile de reproduire l'import de l'image tutum/lamp<br/>
 Une copie de l'image est proposée en local depuis /home/seo/
 
 ## Supprimer tous les conteneurs existants
