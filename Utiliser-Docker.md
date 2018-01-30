@@ -19,7 +19,7 @@ Ajouter le mot de passe de l'utilisateur root : OptimisationSEO<br/>
 On stop tous les conteneurs avec la commande : docker stop $(docker ps -a -q)<br/>
 On supprime tous les conteneurs existant avec la commande : docker rm $(docker ps -a -q)
 
-## Importer l'image proposée par défaut
+# Importer l'image proposée par défaut
 En cas de mauvaise manipulation, supprimer les conteneurs, puis, réimporter l'image.<br/>
 L'image est basée sur tutum/lamp et comprend MySQL et PHP5 ainsi que cURL qui a été ajouté.<br/>
 Chemin pour trouver l'image depuis la machine virtuelle : /home/seo/lamp-mysql-php5-curl.tar<br/>
