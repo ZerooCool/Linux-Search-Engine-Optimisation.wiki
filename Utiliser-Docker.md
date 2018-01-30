@@ -1,9 +1,9 @@
 # Utiliser Docker
-## Mise en place du serveur Lamp (PHP5)
+## Mise en place du serveur LAMP (PHP5)
 Importer l'image avec la commande : docker pull tutum/lamp<br/>
-Démarrer lamp : docker run -d -p 80:80 -p 3306:3306 tutum/lamp<br/>
+Démarrer LAMP : docker run -d -p 80:80 -p 3306:3306 tutum/lamp<br/>
 Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>
-Tutoriel Docker sur le wiki de Vision du web : [Installer une image Docker Lamp](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux#Installer_une_image_Docker_lamp)
+Tutoriel Docker sur le wiki de Vision du web : [Installer une image Docker LAMP](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux#Installer_une_image_Docker_lamp)
 
 Inutile de reproduire l'import de l'image tutum/lamp<br/>
 Une copie de l'image est proposée en local depuis /home/seo/
@@ -40,22 +40,30 @@ Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serv
 ## Entrer dans le shell de l'image
 Voir tous les conteneurs démarrés et les ids de status associés avec la commande : docker ps<br/>
 
+CONTAINER ID | IMAGE | COMMAND | ...<br/>
+479cd5744ea8 | c1d0dc8367a4 | "/run.sh" | ...<br/>
 
-CONTAINER ID | IMAGE | COMMAND | CREATED | STATUS | PORTS | NAMES<br/>
-479cd5744ea8 | c1d0dc8367a4 | "/run.sh" | 3 minutes ago | Up 3 minutes | 0.0.0.0:80->80/tcp, 0.0.0.0:3306->3306/tcp | objective_northcutt
+docker exec -it 479cd5744ea8 bash<br/>
+La console affiche le message suivant : <br/>
+root@479cd5744ea8:/#<br/>
 
+### Mise à jour de l'image Docker LAMP
+apt update<br/>
+apt upgrade
 
-docker exec -it 8d876406448a bash<br/>
-Mise à jour de l'image Docker LAMP cURL : update upgrade<br/>
-Installation du paquet php5-curl
-<br/><br/>
-Les fichiers du site par défaut une fois connecté à l'image Docker : /var/www/html# ls<br/><br/>Maintenir le serveur et le site local.<br/>Ajouter des scripts php ...
+### Installation du paquet cURL
+apt install php5-curl
+
+### Modifier la page d'accueil du serveur LAMP
+Les fichiers du site par défaut une fois connecté à l'image Docker : /var/www/html# ls<br/><br/>
+Ajouter maintenant nos scripts php.<br/><br/>
+Tester si cURL est bien activé avec un script PHP.
 
 ## Sauvegarde de l'image Docker modifiée
-Commiter le conteneur Docker Lamp (PHP5) et cURL pour générer un état à sauvegarder.<br/>
+Commiter le conteneur Docker LAMP (PHP5) et cURL pour générer un état à sauvegarder.<br/>
 Identifier le conteneur a commiter avec la commande : docker ps -a<br/>
 Lancer le commit sur le conteneur avec la commande : docker commit -a "Auteur" -m "message optionnel" <ID du conteneur ou nom> <Tag à donner à l'image>
 <br/><br/>
-Sauvegarder l'image Docker avec Lamp MySQL PHP5 cURL<br/>
+Sauvegarder l'image Docker LAMP et cURL<br/>
 Trouver l'id de l'image a sauvegarder avec la commande : docker images -a<br/>
 docker save -o /home/seo/lamp-mysql-php5-curl.tar c1d0dc8367a4
