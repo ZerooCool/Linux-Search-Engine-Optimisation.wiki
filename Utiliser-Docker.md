@@ -39,6 +39,12 @@ Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serv
 
 ## Entrer dans le shell de l'image
 Voir tous les conteneurs démarrés et les ids de status associés avec la commande : docker ps<br/>
+
+
+CONTAINER ID | IMAGE | COMMAND | CREATED | STATUS | PORTS | NAMES<br/>
+479cd5744ea8 | c1d0dc8367a4 | "/run.sh" | 3 minutes ago | Up 3 minutes | 0.0.0.0:80->80/tcp, 0.0.0.0:3306->3306/tcp | objective_northcutt
+
+
 docker exec -it 8d876406448a bash<br/>
 Mise à jour de l'image Docker LAMP cURL : update upgrade<br/>
 Installation du paquet php5-curl
