@@ -3,8 +3,10 @@
 Importer l'image avec la commande : docker pull tutum/lamp<br/>
 Démarrer lamp : docker run -d -p 80:80 -p 3306:3306 tutum/lamp<br/>
 Cette image peut être modifiée puis sauvegardée a un état personnalisé.
-
 Tutoriel Docker sur le wiki de Vision du web : [Installer une image Docker Lamp](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux#Installer_une_image_Docker_lamp)
+
+Inutile de reproduire l'import de l'image tutum/lamp
+Une copie de l'image est proposée en local depuis /home/seo/
 
 ## Supprimer tous les conteneurs existants
 Normalement, il n'y a pas de conteneurs démarrés ou arrêtés au démarrage de la machine virtuelle SEO Kalamity.<br/>
