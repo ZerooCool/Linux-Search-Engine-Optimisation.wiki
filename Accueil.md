@@ -1,3 +1,3 @@
-Welcome to the Linux-Search-Engine-Optimisation wiki !
+Le wiki Linux-Search-Engine-Optimisation
 
 [Utiliser-Linux-SEO](Utiliser-Linux-SEO)
