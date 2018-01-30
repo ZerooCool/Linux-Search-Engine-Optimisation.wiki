@@ -21,18 +21,19 @@ On supprime tous les conteneurs existant avec la commande : docker rm $(docker p
 
 # Importer l'image proposée par défaut
 En cas de mauvaise manipulation, supprimer les conteneurs, puis, réimporter l'image.<br/>
-L'image est basée sur tutum/lamp et comprend MySQL et PHP5 ainsi que cURL qui a été ajouté.<br/>
-Chemin pour trouver l'image depuis la machine virtuelle : /home/seo/lamp-mysql-php5-curl.tar<br/>
+L'image est basée sur tutum/lamp avec PHP5 et comprend également cURL qui a été ajouté.<br/>
+Le chemin de l'image sur la machine virtuelle : /home/seo/lamp-mysql-php5-curl.tar<br/>
 Importer l'image avec la commande : docker load -i /home/seo/lamp-mysql-php5-curl.tar
 
 ## Se connecter à l'image
 Voir toutes les images disponibles avec la commande : docker images<br/>
-docker run -d -p 80:80 -p 3306:3306 8d876406448a
+docker run -d -p 80:80 -p 3306:3306 8d876406448a<br/><br/>
+Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur LAMP.
 
 ## Entrer dans le shell de l'image avec l'id de status du conteneur
 Voir tous les conteneurs démarrés et les ids associées avec la commande : docker ps<br/>
 docker exec -it 8d876406448a bash<br/>
-Mise à jour de l'image Docker Lamp MySQL PHP5 curl : update upgrade<br/>
+Mise à jour de l'image Docker LAMP curl : update upgrade<br/>
 Installation du paquet php5-curl
 <br/><br/>
 Les fichiers du site par défaut une fois connecté à l'image Docker : /var/www/html# ls<br/><br/>Maintenir le serveur et le site local.<br/>Ajouter des scripts php ...
