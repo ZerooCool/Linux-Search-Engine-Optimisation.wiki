@@ -59,8 +59,8 @@ Les fichiers du site par défaut une fois connecté à l'image Docker : `cd /var
 Lister les fichiers : `ls`<br/><br/>
 Ajouter maintenant les scripts php nécessaires.<br/><br/>
 Tester si cURL est bien activé avec un script PHP.<br/>
-`<?php`
-`echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'`
+`<?php`<br/>
+`echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'`<br/>
 `?>`
 
 ## Sauvegarde de l'image Docker modifiée
