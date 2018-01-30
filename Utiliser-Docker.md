@@ -10,14 +10,17 @@ Une copie de l'image est proposée en local depuis /home/seo/
 
 # Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de tutum/lamp, aucun conteneur n'est présent.<br/>
-Vérifier si des conteneurs sont arrêtés : docker ps -a<br/>
-Vérifier si des conteneurs sont démarrés : docker ps
+Vérifier si des conteneurs présents sont arrêtés : docker ps -a<br/>
+Vérifier si des conteneurs présents sont démarrés : docker ps
 
 ## Stopper et supprimer des conteneurs
 Se connecter en super utilisateur : su<br/>
 Saisir le mot de passe de l'utilisateur root : OptimisationSEO<br/>
 On stop tous les conteneurs avec la commande : docker stop $(docker ps -a -q)<br/>
 On supprime tous les conteneurs existant avec la commande : docker rm $(docker ps -a -q)
+
+En cas de mauvaises manipulations, arrêter et supprimer les conteneurs existants.<br/>
+Recommencer en important l'image sauvegardée localement avec le fichier /home/seo/lamp-mysql-php5-curl.tar
 
 # Importer la sauvegarde locale de l'image
 L'image est basée sur tutum/lamp avec PHP5 et comprend également cURL qui a été ajouté.<br/>
