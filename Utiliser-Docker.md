@@ -20,8 +20,8 @@ On stop tous les conteneurs avec la commande : docker stop $(docker ps -a -q)<br
 On supprime tous les conteneurs existant avec la commande : docker rm $(docker ps -a -q)
 
 ## Importer l'image proposée par défaut
-En cas de mauvaise manipulation, il suffit de supprimer les conteneurs puis de réimporter l'image.<br/>
-L'image est basée sur celle de tutum/lamp qui comprend MySQL et PHP5 ainsi que cURL qui a été ajouté.<br/>
+En cas de mauvaise manipulation, supprimer les conteneurs, puis, réimporter l'image.<br/>
+L'image est basée sur tutum/lamp et comprend MySQL et PHP5 ainsi que cURL qui a été ajouté.<br/><br/>
 Chemin pour trouver l'image depuis la machine virtuelle : /home/seo/lamp-mysql-php5-curl.tar<br/>
 Importer l'image avec la commande : docker load -i /home/seo/lamp-mysql-php5-curl.tar
 
