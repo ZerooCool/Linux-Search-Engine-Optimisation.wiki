@@ -8,15 +8,17 @@ Tutoriel Docker sur le wiki de Vision du web : [Installer une image Docker Lamp]
 Inutile de reproduire l'import de l'image tutum/lamp<br/>
 Une copie de l'image est proposée en local depuis /home/seo/
 
-## Supprimer les conteneurs existants
-Il n'y a aucun conteneur démarré ou arrêté au démarrage de la machine virtuelle SEO Kalamity.<br/>
-Si des conteneurs Docker existent déjà, vous pouvez les supprimer.
-<br/><br/>
-Se connecter en super utilisateur : su<br/>
-Ajouter le mot de passe de l'utilisateur root : OptimisationSEO
-<br/><br/>
+## Stopper et supprimer les conteneurs existants
+Il n'y a aucun conteneur Docker de chargé au démarrage de la machine virtuelle SEO Kalamity.
+
+### Vérifier l'état des conteneurs existants
 Vérifier si des conteneurs sont arrêtés : docker ps -a<br/>
 Vérifier si des conteneurs sont démarrés : docker ps
+
+### Si des conteneurs Docker existent déjà, vous pouvez les supprimer.
+Se connecter en super utilisateur : su<br/>
+Ajouter le mot de passe de l'utilisateur root : OptimisationSEO
+
 <br/><br/>
 On stop tous les conteneurs avec la commande : docker stop $(docker ps -a -q)<br/>
 On supprime tous les conteneurs existant avec la commande : docker rm $(docker ps -a -q)
