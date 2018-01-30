@@ -19,16 +19,17 @@ Ajouter le mot de passe de l'utilisateur root : OptimisationSEO<br/>
 On stop tous les conteneurs avec la commande : docker stop $(docker ps -a -q)<br/>
 On supprime tous les conteneurs existant avec la commande : docker rm $(docker ps -a -q)
 
-## Importer l'image sauvegardée dans le dossier /home/seo/lamp-mysql-php5-curl.tar
-En cas de mauvaise manipulation, il suffira de supprimer les conteneurs puis de réimporter cette image.<br/>
+## Importer l'image proposée par défaut
+En cas de mauvaise manipulation, il suffit de supprimer les conteneurs puis de réimporter l'image.<br/>
 L'image est basée sur celle de tutum/lamp qui comprend MySQL et PHP5 ainsi que cURL qui a été ajouté.<br/>
-docker load -i /home/seo/lamp-mysql-php5-curl.tar
+Chemin pour trouver l'image depuis la machine virtuelle : /home/seo/lamp-mysql-php5-curl.tar<br/>
+Importer l'image avec la commande : docker load -i /home/seo/lamp-mysql-php5-curl.tar
 
 ## Se connecter à l'image
 Voir toutes les images disponibles avec la commande : docker images<br/>
 docker run -d -p 80:80 -p 3306:3306 8d876406448a
 
-## Entrer dans le bash de Nginx avec l'id de status du conteneur
+## Entrer dans le shell de l'image avec l'id de status du conteneur
 Voir tous les conteneurs démarrés et les ids associées avec la commande : docker ps<br/>
 docker exec -it 8d876406448a bash<br/>
 Mise à jour de l'image Docker Lamp MySQL PHP5 curl : update upgrade<br/>
