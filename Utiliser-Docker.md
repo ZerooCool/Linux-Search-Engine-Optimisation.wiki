@@ -32,7 +32,9 @@ Voir toutes les images disponibles avec la commande : docker images<br/>
 REPOSITORY | TAG | IMAGE ID | CREATED | SIZE<br/>
 none | none | c1d0dc8367a4 | 11 days ago | 787MB
 
-docker run -d -p 80:80 -p 3306:3306 8d876406448a<br/><br/>
+docker run -d -p 80:80 -p 3306:3306 c1d0dc8367a4<br/>
+La console affiche le message suivant : <br/>
+479cd5744ea8c820584164297e16842afedbcd613062b20d904cfd1ff1ab8026<br/><br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur LAMP.
 
 ## Entrer dans le shell de l'image
