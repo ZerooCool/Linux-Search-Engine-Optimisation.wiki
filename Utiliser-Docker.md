@@ -1,5 +1,5 @@
 # Utiliser Docker
-## Mise en place du serveur Lamp PHP5 MySQL
+## Mise en place du serveur Lamp (PHP5)
 Importer l'image avec la commande : docker pull tutum/lamp<br/>
 Démarrer lamp : docker run -d -p 80:80 -p 3306:3306 tutum/lamp<br/>
 Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>
@@ -15,11 +15,11 @@ Vérifier si des conteneurs sont démarrés : docker ps
 
 ## Stopper et supprimer des conteneurs
 Se connecter en super utilisateur : su<br/>
-Ajouter le mot de passe de l'utilisateur root : OptimisationSEO<br/>
+Saisir le mot de passe de l'utilisateur root : OptimisationSEO<br/>
 On stop tous les conteneurs avec la commande : docker stop $(docker ps -a -q)<br/>
 On supprime tous les conteneurs existant avec la commande : docker rm $(docker ps -a -q)
 
-# Importer l'image proposée par défaut
+# Importer l'image proposée dans le dossier /home/seo
 En cas de mauvaise manipulation, supprimer les conteneurs, puis, réimporter l'image.<br/>
 L'image est basée sur tutum/lamp avec PHP5 et comprend également cURL qui a été ajouté.<br/>
 Le chemin de l'image sur la machine virtuelle : /home/seo/lamp-mysql-php5-curl.tar<br/>
@@ -33,13 +33,13 @@ Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serv
 ## Entrer dans le shell de l'image
 Voir tous les conteneurs démarrés et les ids de status associés avec la commande : docker ps<br/>
 docker exec -it 8d876406448a bash<br/>
-Mise à jour de l'image Docker LAMP curl : update upgrade<br/>
+Mise à jour de l'image Docker LAMP cURL : update upgrade<br/>
 Installation du paquet php5-curl
 <br/><br/>
 Les fichiers du site par défaut une fois connecté à l'image Docker : /var/www/html# ls<br/><br/>Maintenir le serveur et le site local.<br/>Ajouter des scripts php ...
 
 ## Sauvegarde de l'image Docker modifiée
-Commiter le conteneur Docker avec Lamp MySQL PHP5 cURL pour générer l'état à sauvegarder.<br/>
+Commiter le conteneur Docker Lamp (PHP5) et cURL pour générer un état à sauvegarder.<br/>
 Identifier le conteneur a commiter avec la commande : docker ps -a<br/>
 Lancer le commit sur le conteneur avec la commande : docker commit -a "Auteur" -m "message optionnel" <ID du conteneur ou nom> <Tag à donner à l'image>
 <br/><br/>
