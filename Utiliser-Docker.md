@@ -28,24 +28,24 @@ Importer l'image avec la commande : `docker load -i /home/seo/lamp-mysql-php5-cu
 ## Lancer l'image
 Voir toutes les images disponibles avec la commande : `docker images`<br/><br/>
 `docker images`<br/>
-La console affiche :<br/>
+La console affiche le message suivant :<br/>
 `REPOSITORY | TAG | IMAGE ID | CREATED | SIZE`<br/>
 `none | none | c1d0dc8367a4 | 11 days ago | 787MB`<br/><br/>
 Lancer l'image :
 `docker run -d -p 80:80 -p 3306:3306 c1d0dc8367a4`<br/>
-La console affiche le message suivant : <br/>
+La console affiche le message suivant :<br/>
 `479cd5744ea8c820584164297e16842afedbcd613062b20d904cfd1ff1ab8026`<br/><br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur LAMP.
 
 ## Entrer dans le shell de l'image
 Voir tous les conteneurs démarrés et les ids de status associés avec la commande : `docker ps`<br/><br/>
 `docker ps`<br/>
-La console affiche :<br/>
+La console affiche le message suivant :<br/>
 `CONTAINER ID | IMAGE | COMMAND | ...`<br/>
 `479cd5744ea8 | c1d0dc8367a4 | "/run.sh" | ...`<br/><br/>
 Entrer dans le shell de l'image :<br/>
 `docker exec -it 479cd5744ea8 bash`<br/>
-La console affiche le message suivant : <br/>
+La console affiche le message suivant :<br/>
 `root@479cd5744ea8:/#`
 
 ### Mise à jour de l'image Docker LAMP
