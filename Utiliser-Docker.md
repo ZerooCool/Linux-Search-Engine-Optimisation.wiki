@@ -1,5 +1,5 @@
 # Utiliser Docker
-## Mise en place du serveur Lamp PHP5 MySQL avec une image Docker<br/>
+## Mise en place du serveur Lamp PHP5 MySQL
 Importer l'image avec la commande : docker pull tutum/lamp<br/>
 Démarrer lamp : docker run -d -p 80:80 -p 3306:3306 tutum/lamp<br/>
 Cette image peut être modifiée puis sauvegardée a un état personnalisé.
