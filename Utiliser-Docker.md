@@ -8,8 +8,8 @@ Tutoriel Docker sur le wiki de Vision du web : [Installer une image Docker Lamp]
 Inutile de reproduire l'import de l'image tutum/lamp<br/>
 Une copie de l'image est proposée en local depuis /home/seo/
 
-## Supprimer tous les conteneurs existants
-Normalement, il n'y a pas de conteneurs démarrés ou arrêtés au démarrage de la machine virtuelle SEO Kalamity.<br/>
+## Supprimer les conteneurs existants
+Il n'y a aucun conteneur démarré ou arrêté au démarrage de la machine virtuelle SEO Kalamity.<br/>
 Si des conteneurs Docker existent déjà, vous pouvez les supprimer.
 <br/><br/>
 Se connecter en super utilisateur : su<br/>
