@@ -56,12 +56,15 @@ apt upgrade
 apt install php5-curl
 
 ### Modifier la page d'accueil du serveur LAMP
-Les fichiers du site par défaut une fois connecté à l'image Docker : cd /var/www/html<br/>ls<br/><br/>
+Les fichiers du site par défaut une fois connecté à l'image Docker : cd /var/www/html<br/>
+Lister les fichiers : ls<br/><br/>
 Ajouter maintenant les scripts php nécessaires.<br/><br/>
 Tester si cURL est bien activé avec un script PHP.<br/>
-<code><?php<br/>
-echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'<br/>
-?></code>
+<code>
+<?php
+echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'
+?>
+</code>
 
 ## Sauvegarde de l'image Docker modifiée
 Commiter le conteneur Docker LAMP (PHP5) et cURL pour générer un état à sauvegarder.<br/>
