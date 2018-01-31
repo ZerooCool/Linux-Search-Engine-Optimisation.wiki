@@ -79,10 +79,10 @@ Lancer le commit du conteneur avec la commande type : `docker commit -a "Auteur"
 Lancer le commit du conteneur avec la commande :<br/>
 `docker commit -a "kalamity" -m "sauvegarde" 479cd5744ea8 lamp`
 <br/><br/>
-Trouver l'id de l'image a sauvegarder avec la commande : `docker images -a`<br/><br/>
-docker images -a<br/>
-lamp | latest | 4eedb51afd9b | 3 minutes ago | 913MB<br/>
-none | none | c1d0dc8367a4 | 11 days ago | 787MB<br/>
+Trouver le nom ( ou l'id ? ) de l'image a sauvegarder avec la commande : `docker images -a`<br/><br/>
+`docker images -a`<br/>
+`lamp | latest | 4eedb51afd9b | 3 minutes ago | 913MB`<br/>
+`none | none | c1d0dc8367a4 | 11 days ago | 787MB`<br/>
 
 Sauvegarder l'image Docker LAMP et cURL<br/>
 `docker save -o /home/seo/lamp-curl.tar lamp`
