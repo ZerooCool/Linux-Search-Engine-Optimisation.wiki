@@ -75,7 +75,7 @@ Identifier le conteneur a commiter avec la commande : `docker ps -a`<br/>
 `479cd5744ea8 | c1d0dc8367a4 | "/run.sh" ...`<br/>
 
 Lancer le commit sur le conteneur avec la commande : `docker commit -a "Auteur" -m "message optionnel" <ID du conteneur ou nom> <Tag à donner à l'image>`<br/>
-`docker commit -a "Kalamity" -m "La sauvegarde" 479cd5744ea8 Fonctionnel`
+`docker commit -a "kalamity" -m "sauvegarde" 479cd5744ea8 lamp`
 <br/><br/>
 Sauvegarder l'image Docker LAMP et cURL<br/>
 Trouver l'id de l'image a sauvegarder avec la commande : `docker images -a`<br/>
