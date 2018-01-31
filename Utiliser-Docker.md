@@ -68,7 +68,8 @@ nano curl.php<br/>
 
 ## Sauvegarde de l'image Docker modifiée
 Commiter le conteneur Docker LAMP (PHP5) et cURL pour générer un état à sauvegarder.<br/>
-Identifier le conteneur a commiter avec la commande : `docker ps -a`<br/><br/>
+Identifier le conteneur a commiter avec la commande : `docker ps -a`<br/>
+
 `docker ps -a`<br/>
 `CONTAINER ID | IMAGE | COMMAND ...`<br/>
 `479cd5744ea8 | c1d0dc8367a4 | "/run.sh" ...`<br/>
