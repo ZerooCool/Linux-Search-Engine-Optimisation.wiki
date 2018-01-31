@@ -59,15 +59,22 @@ La console affiche le message suivant :<br/>
 Les fichiers du site par défaut une fois connecté à l'image Docker : `cd /var/www/html`<br/>
 Lister les fichiers : `ls`<br/><br/>
 Ajouter maintenant les scripts php nécessaires.<br/><br/>
-Tester si cURL est bien activé avec un script PHP.<br/>
+Tester si cURL est bien activé avec un script PHP dans le fichier curl.php<br/>
+touch curl.php<br/>
+nano curl.php<br/>
 `<?php`<br/>
 `echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'`<br/>
 `?>`
 
 ## Sauvegarde de l'image Docker modifiée
 Commiter le conteneur Docker LAMP (PHP5) et cURL pour générer un état à sauvegarder.<br/>
-Identifier le conteneur a commiter avec la commande : `docker ps -a`<br/>
-Lancer le commit sur le conteneur avec la commande : `docker commit -a "Auteur" -m "message optionnel" <ID du conteneur ou nom> <Tag à donner à l'image>`
+Identifier le conteneur a commiter avec la commande : `docker ps -a`<br/><br/>
+docker ps -a<br/>
+CONTAINER ID | IMAGE | COMMAND ...<br/>
+479cd5744ea8 | c1d0dc8367a4 | "/run.sh" ...<br/>
+
+Lancer le commit sur le conteneur avec la commande : `docker commit -a "Auteur" -m "message optionnel" <ID du conteneur ou nom> <Tag à donner à l'image><br/>
+docker commit -a "Kalamity" -m "La sauvegarde" 479cd5744ea8 Fonctionnel
 <br/><br/>
 Sauvegarder l'image Docker LAMP et cURL<br/>
 Trouver l'id de l'image a sauvegarder avec la commande : `docker images -a`<br/>
