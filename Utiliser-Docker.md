@@ -68,6 +68,7 @@ nano curl.php<br/>
 
 ## Sauvegarde de l'image Docker modifiée
 Commiter le conteneur Docker LAMP (PHP5) et cURL pour générer un état à sauvegarder.<br/>
+Ouvrir à nouveau le terminal pour ne pas être dans le shell Docker de l'image.<br/>
 Identifier le conteneur a commiter avec la commande : `docker ps -a`<br/>
 
 `docker ps -a`<br/>
@@ -78,6 +79,10 @@ Lancer le commit du conteneur avec la commande type : `docker commit -a "Auteur"
 Lancer le commit du conteneur avec la commande :<br/>
 `docker commit -a "kalamity" -m "sauvegarde" 479cd5744ea8 lamp`
 <br/><br/>
+Trouver l'id de l'image a sauvegarder avec la commande : `docker images -a`<br/><br/>
+docker images -a<br/>
+lamp | latest | 4eedb51afd9b | 3 minutes ago | 913MB<br/>
+none | none | c1d0dc8367a4 | 11 days ago | 787MB<br/>
+
 Sauvegarder l'image Docker LAMP et cURL<br/>
-Trouver l'id de l'image a sauvegarder avec la commande : `docker images -a`<br/>
-`docker save -o /home/seo/lamp-mysql-php5-curl.tar c1d0dc8367a4`
+`docker save -o /home/seo/lamp-curl.tar lamp`
