@@ -12,6 +12,8 @@ Une copie de l'image est proposée en local depuis /home/seo/
 ## Utiliser une image Docker Debian
 docker pull debian
 
+Passer le tutoriel de tutum/lamp vers celui pour Debian.
+
 # Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de tutum/lamp, aucun conteneur n'est présent.<br/>
 Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
