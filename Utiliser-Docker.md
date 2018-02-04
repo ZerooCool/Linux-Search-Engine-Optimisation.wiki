@@ -24,9 +24,8 @@ On stop tous les conteneurs avec la commande : `docker stop $(docker ps -a -q)`<
 On supprime tous les conteneurs existant avec la commande : `docker rm $(docker ps -a -q)`<br/>
 En cas de mauvaises manipulations, arrêter et supprimer les conteneurs existants.
 
-## Supprimer les images existantes
-Lister les images existantes avec la commande <code>docker images.</code><br/>
-Supprimer les images avec la commande <code>docker rmi Image Image</code>
+## Supprimer toutes les images existantes
+Supprimer toutes les images existantes avec la commande <code>docker rmi $(docker images -q)</code>
 
 # Importer la sauvegarde locale de l'image
 L'image est basée sur tutum/lamp (PHP5) et comprend également cURL qui a été ajouté.<br/>
