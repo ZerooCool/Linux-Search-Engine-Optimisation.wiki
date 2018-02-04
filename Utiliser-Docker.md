@@ -43,7 +43,8 @@ Lancer l'image :
 `docker run -d -p 80:80 -p 3306:3306 c1d0dc8367a4`<br/>
 La console affiche le message suivant :<br/>
 `479cd5744ea8c820584164297e16842afedbcd613062b20d904cfd1ff1ab8026`<br/><br/>
-Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur LAMP.
+Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur LAMP.<br/>
+Je supprime l'historique du navigateur pour forcer la page localhost au redémarrage du navigateur.
 
 ## Entrer dans le shell de l'image
 Voir tous les conteneurs démarrés et les ids de status associés avec la commande : `docker ps`<br/><br/>
