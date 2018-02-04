@@ -9,9 +9,9 @@ Tutoriel Docker sur le wiki de Vision du web : [Installer une image Docker LAMP]
 Inutile de reproduire l'import de l'image tutum/lamp<br/>
 Une copie de l'image est proposée en local depuis /home/seo/
 
-<!-- ## Utiliser une image Docker Debian
-docker pull debian -->
-<!-- -->
+## Utiliser une image Docker Debian
+docker pull debian
+
 # Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de tutum/lamp, aucun conteneur n'est présent.<br/>
 Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
@@ -25,8 +25,8 @@ On supprime tous les conteneurs existant avec la commande : `docker rm $(docker 
 En cas de mauvaises manipulations, arrêter et supprimer les conteneurs existants.
 
 ## Supprimer les images existantes
-Lister les images existantes avec la commande docker images.
-Supprimer les images avec la commande docker rmi Image Image
+Lister les images existantes avec la commande <code>docker images.</code><br/>
+Supprimer les images avec la commande <code>docker rmi Image Image</code>
 
 # Importer la sauvegarde locale de l'image
 L'image est basée sur tutum/lamp (PHP5) et comprend également cURL qui a été ajouté.<br/>
