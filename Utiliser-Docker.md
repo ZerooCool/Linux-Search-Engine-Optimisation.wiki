@@ -9,7 +9,7 @@ Tutoriel Docker sur le wiki de Vision du web : [Installer une image Docker LAMP]
 Inutile de reproduire l'import de l'image tutum/lamp<br/>
 Une copie de l'image est proposée en local depuis /home/seo/
 
-# Utiliser une image Docker Debian
+## Utiliser une image Docker Debian
 docker pull debian
 
 # Vérifier l'état des conteneurs
