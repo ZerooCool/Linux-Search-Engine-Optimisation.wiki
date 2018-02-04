@@ -24,6 +24,10 @@ On stop tous les conteneurs avec la commande : `docker stop $(docker ps -a -q)`<
 On supprime tous les conteneurs existant avec la commande : `docker rm $(docker ps -a -q)`<br/>
 En cas de mauvaises manipulations, arrêter et supprimer les conteneurs existants.
 
+## Supprimer les images existantes
+Lister les images existantes avec la commande docker images.
+Supprimer les images avec la commande docker rmi Image Image
+
 # Importer la sauvegarde locale de l'image
 L'image est basée sur tutum/lamp (PHP5) et comprend également cURL qui a été ajouté.<br/>
 Le chemin de l'image sur la machine virtuelle : /home/seo/lamp-mysql-php5-curl.tar<br/>
