@@ -3,10 +3,8 @@
 Utilisation de la distribution Debian GNU/Linux 9.3<br/>
 Importer l'image avec la commande : `docker pull debian`<br/>
 Démarrer Debian : `docker run --name Debian2 -p 80:80 -t -i debian /bin/bash`<br/>
-Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/><br/>
+Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>Une copie de l'image est proposée en local depuis /home/seo/<br/><br/>
 Tutoriel Docker sur le wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
-
-Une copie de l'image est proposée en local depuis /home/seo/
 
 # Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de tutum/lamp, aucun conteneur n'est présent.<br/>
