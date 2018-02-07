@@ -27,7 +27,8 @@ Supprimer tous les conteneurs existants avec la commande : `docker rm $(docker p
 Supprimer toutes les images existantes avec la commande <code>docker rmi $(docker images -q)</code>
 
 # Importer la sauvegarde locale de l'image
-L'image basée sur Debian comprend également Apache2 PHP7.0 PHP7-cURL MariaDB PHPMyAdmin Joomla.<br/>
+L'image basée sur Debian comprend également :<br/>
+Apache2 PHP7.0 PHP7-cURL MariaDB PHPMyAdmin Joomla.<br/><br/>
 Le chemin de l'image sur la machine virtuelle : /home/seo/debian.tar<br/>
 Importer l'image avec la commande : `docker load -i /home/seo/debian.tar`<br/>
 La console affiche le message suivant : `Loaded image ID:<br/>
