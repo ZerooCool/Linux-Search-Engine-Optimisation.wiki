@@ -43,10 +43,10 @@ Lancer l'image :
 `docker run --name Debian -p 80:80 -t -i f4e36cb1884b /bin/bash`<br/>
 La console affiche le message suivant :<br/>
 `f74baae0d858645a5ffe9a8a0547d822a138aced1cd9bb41f11d58f4bc7cd120`<br/>Relancer le serveur :<br/>
-service apache2 restart<br/>
-service mysql restart<br/><br/>
+`service apache2 restart`<br/>
+`service mysql restart`<br/><br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur Apache2.<br/>
-Je supprime l'historique du navigateur au redémarrage du navigateur pour forcer l'affichage de la page localhost.
+Je supprime l'historique du navigateur au redémarrage du navigateur pour forcer la page localhost.
 
 ## Entrer dans le shell de l'image
 Voir tous les conteneurs démarrés et les ids de status associés avec la commande : `docker ps`<br/><br/>
