@@ -6,7 +6,13 @@ Démarrer Debian : `docker run --name Debian2 -p 80:80 -t -i debian /bin/bash`<b
 Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>Une copie de l'image est proposée en local depuis /home/seo/<br/><br/>
 Tutoriel Docker sur le wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
 
-# Vérifier l'état des conteneurs
+# Supprimer les conteneurs et images existantes
+Commencer avec un système propre si vous êtes un nouvel utilisateur de Docker.<br/>
+Arrêter et supprimer les conteneurs et les images.<br/>
+Importer alors l'image proposée en local comme expliqué par après.<br/>
+En cas de mauvaises manipulations, recommencer cette étape de suppression et d'import.
+
+## Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de Debian, aucun conteneur n'est présent.<br/>
 Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
 Vérifier si des conteneurs présents sont démarrés : `docker ps`
@@ -14,9 +20,8 @@ Vérifier si des conteneurs présents sont démarrés : `docker ps`
 ## Stopper et supprimer des conteneurs
 Se connecter en super utilisateur : `su`<br/>
 Saisir le mot de passe de l'utilisateur root : OptimisationSEO<br/>
-On stop tous les conteneurs avec la commande : `docker stop $(docker ps -a -q)`<br/>
-On supprime tous les conteneurs existant avec la commande : `docker rm $(docker ps -a -q)`<br/>
-En cas de mauvaises manipulations, arrêter et supprimer les conteneurs existants.
+Stopper tous les conteneurs avec la commande : `docker stop $(docker ps -a -q)`<br/>
+Supprimer tous les conteneurs existants avec la commande : `docker rm $(docker ps -a -q)`<br/>
 
 ## Supprimer toutes les images existantes
 Supprimer toutes les images existantes avec la commande <code>docker rmi $(docker images -q)</code>
