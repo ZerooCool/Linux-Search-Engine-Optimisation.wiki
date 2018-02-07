@@ -7,7 +7,7 @@ Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/
 Tutoriel Docker sur le wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
 
 # Vérifier l'état des conteneurs
-Si vous n'avez pas importé l'image de tutum/lamp, aucun conteneur n'est présent.<br/>
+Si vous n'avez pas importé l'image de Debian, aucun conteneur n'est présent.<br/>
 Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
 Vérifier si des conteneurs présents sont démarrés : `docker ps`
 
@@ -22,9 +22,9 @@ En cas de mauvaises manipulations, arrêter et supprimer les conteneurs existant
 Supprimer toutes les images existantes avec la commande <code>docker rmi $(docker images -q)</code>
 
 # Importer la sauvegarde locale de l'image
-L'image est basée sur tutum/lamp (PHP5) et comprend également cURL qui a été ajouté.<br/>
-Le chemin de l'image sur la machine virtuelle : /home/seo/lamp-mysql-php5-curl.tar<br/>
-Importer l'image avec la commande : `docker load -i /home/seo/lamp-mysql-php5-curl.tar`<br/>La console affiche le message suivant : `Loaded image ID: sha256:c1d0dc8367a439adae33c00ccb0bed8e2411e8b1e61f9a2e35ca278a32644bb0`
+L'image basée sur Debian comprend également ... ... ... ... ... .<br/>
+Le chemin de l'image sur la machine virtuelle : /home/seo/xxxxxxxxxxxx.tar<br/>
+Importer l'image avec la commande : `docker load -i /home/seo/xxxxxxxxxxxx.tar`<br/>La console affiche le message suivant : `Loaded image ID: sha256:c1d0dc8367a439adae33c00ccb0bed8e2411e8b1e61f9a2e35ca278a32644bb0`
 
 ## Lancer l'image
 Voir toutes les images disponibles avec la commande : `docker images`<br/><br/>
