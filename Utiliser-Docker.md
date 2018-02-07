@@ -1,18 +1,12 @@
 # Utiliser Docker
-## Mise en place du serveur LAMP (PHP5)
-Utilisation de la distribution Ubuntu 14.04.5 LTS avec l'image Docker tutum/lamp<br/>
-Importer l'image avec la commande : `docker pull tutum/lamp`<br/>
-Démarrer LAMP : `docker run -d -p 80:80 -p 3306:3306 tutum/lamp`<br/>
+## Mise en place du serveur Debian sous Docker
+Utilisation de la distribution Debian GNU/Linux 9.3<br/>
+Importer l'image avec la commande : `docker pull debian`<br/>
+Démarrer Debian : `docker run --name Debian2 -p 80:80 -t -i debian /bin/bash`<br/>
 Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/><br/>
-Tutoriel Docker sur le wiki de Vision du web : [Installer une image Docker LAMP](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux#Installer_une_image_Docker_lamp)
+Tutoriel Docker sur le wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
 
-Inutile de reproduire l'import de l'image tutum/lamp<br/>
 Une copie de l'image est proposée en local depuis /home/seo/
-
-## Utiliser une image Docker Debian
-docker pull debian
-
-Passer le tutoriel de tutum/lamp vers celui pour Debian.
 
 # Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de tutum/lamp, aucun conteneur n'est présent.<br/>
