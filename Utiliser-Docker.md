@@ -6,10 +6,10 @@ Démarrer Debian : `docker run --name Debian2 -p 80:80 -t -i debian /bin/bash`<b
 Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>Une copie de l'image est proposée en local depuis /home/seo/<br/><br/>
 Tutoriel Docker sur le wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
 
-# Supprimer les conteneurs et images existantes
+# Supprimer conteneurs et images
 Commencer avec un système propre si vous êtes un nouvel utilisateur de Docker.<br/>
 Arrêter et supprimer les conteneurs et les images.<br/>
-Importer alors l'image proposée en local comme expliqué par après.<br/>
+Importer l'image de sauvegarde proposée en local.<br/>
 En cas de mauvaises manipulations, recommencer cette étape de suppression et d'import.
 
 ## Vérifier l'état des conteneurs
