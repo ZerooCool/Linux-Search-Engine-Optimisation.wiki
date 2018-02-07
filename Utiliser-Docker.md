@@ -27,22 +27,26 @@ Supprimer tous les conteneurs existants avec la commande : `docker rm $(docker p
 Supprimer toutes les images existantes avec la commande <code>docker rmi $(docker images -q)</code>
 
 # Importer la sauvegarde locale de l'image
-L'image basée sur Debian comprend également ... ... ... ... ... .<br/>
-Le chemin de l'image sur la machine virtuelle : /home/seo/xxxxxxxxxxxx.tar<br/>
-Importer l'image avec la commande : `docker load -i /home/seo/xxxxxxxxxxxx.tar`<br/>La console affiche le message suivant : `Loaded image ID: sha256:c1d0dc8367a439adae33c00ccb0bed8e2411e8b1e61f9a2e35ca278a32644bb0`
+L'image basée sur Debian comprend également Apache2 PHP7.0 PHP7-cURL MariaDB PHPMyAdmin Joomla.<br/>
+Le chemin de l'image sur la machine virtuelle : /home/seo/debian.tar<br/>
+Importer l'image avec la commande : `docker load -i /home/seo/debian.tar`<br/>
+La console affiche le message suivant : `Loaded image ID:<br/>
+sha256:f4e36cb1884bd396485cffe426908fe3d27af4d8b1f6f95aa41f8057efc22cd0
 
 ## Lancer l'image
 Voir toutes les images disponibles avec la commande : `docker images`<br/><br/>
 `docker images`<br/>
 La console affiche le message suivant :<br/>
 `REPOSITORY | TAG | IMAGE ID | CREATED | SIZE`<br/>
-`none | none | c1d0dc8367a4 | 11 days ago | 787MB`<br/><br/>
+`none | none | f4e36cb1884b | 11 days ago | 787MB`<br/><br/>
 Lancer l'image :
-`docker run -d -p 80:80 -p 3306:3306 c1d0dc8367a4`<br/>
+`docker run --name Debian -p 80:80 -t -i f4e36cb1884b /bin/bash`<br/>
 La console affiche le message suivant :<br/>
-`479cd5744ea8c820584164297e16842afedbcd613062b20d904cfd1ff1ab8026`<br/><br/>
-Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur LAMP.<br/>
-Je supprime l'historique du navigateur pour forcer la page localhost au redémarrage du navigateur.
+`f74baae0d858645a5ffe9a8a0547d822a138aced1cd9bb41f11d58f4bc7cd120`<br/>Relancer le serveur :<br/>
+service apache2 restart<br/>
+service mysql restart<br/><br/>
+Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur Apache2.<br/>
+Je supprime l'historique du navigateur au redémarrage du navigateur pour forcer l'affichage de la page localhost.
 
 ## Entrer dans le shell de l'image
 Voir tous les conteneurs démarrés et les ids de status associés avec la commande : `docker ps`<br/><br/>
