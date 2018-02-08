@@ -49,6 +49,10 @@ La console affiche le message suivant :<br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur Apache2.<br/>
 Suppression de l'historique au redémarrage du navigateur pour rafraîchir la page localhost.
 
+Si `exit` la même commande ne permet pas de relancer le serveur car le nom Debian existe déjà.<br/>
+Utiliser docker ps -a pour lister les conteneurs<br/>
+Entrer dans le conteneur avec docker exec -ti <nom ou ID du container> /bin/bash (Vérifier !!!)
+
 ### Mise à jour de l'image Docker LAMP
 `apt update`<br/>
 `apt upgrade`
