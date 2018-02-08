@@ -54,16 +54,17 @@ Utiliser `docker ps -a` pour lister les conteneurs<br/>
 Entrer dans le conteneur avec `docker exec -ti <nom ou ID du container> /bin/bash`<br/>
 Le conteneur conserve les modifications effectuées sur la base de données.<br/>
 <br/>
-Voir la procédure de sauvegarde par la suite.<br/><br/>
+Voir plus bas pour la procédure de sauvegarde.<br/><br/>
 Optimiser la sauvegarder du conteneur - TODO.<br/>
-Ici, quelques lignes sont modifiées dans la base de données.<br/>
+Ici, quelques lignes sont modifiées dans la base de données MariaDB.<br/>
 Le commit du conteneur et la sauvegarde de l'image ajoutent 200Mo à l'image.<br/>
 persistance         latest              beeb2be0d826        40 seconds ago      974MB<br/>
 <none>              <none>              f4e36cb1884b        3 days ago          781MB
 
-### Mise à jour de l'image Docker LAMP
+### Mise à jour de l'image par défaut Docker debian
 `apt update`<br/>
 `apt upgrade`
+
 ### Installation du paquet cURL
 `apt install php5-curl`
 
