@@ -35,11 +35,10 @@ La console affiche le message suivant : `Loaded image ID:<br/>
 sha256:f4e36cb1884bd396485cffe426908fe3d27af4d8b1f6f95aa41f8057efc22cd0
 
 ## Lancer l'image
-Voir toutes les images disponibles avec la commande : `docker images`<br/><br/>
-`docker images`<br/>
+Voir toutes les images disponibles avec la commande : `docker images`<br/>
 La console affiche le message suivant :<br/>
 `REPOSITORY | TAG | IMAGE ID | CREATED | SIZE`<br/>
-`none | none | f4e36cb1884b | 11 days ago | 787MB`<br/><br/>
+`none | none | f4e36cb1884b | 11 days ago | 787MB`
 
 ## Entrer dans le shell de l'image
 `docker run --name Debian -p 80:80 -t -i f4e36cb1884b /bin/bash`<br/>
