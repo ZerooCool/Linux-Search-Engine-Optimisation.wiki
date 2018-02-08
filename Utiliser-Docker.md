@@ -47,11 +47,14 @@ La console affiche le message suivant :<br/>
 `service apache2 restart`<br/>
 `service mysql restart`<br/><br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur Apache2.<br/>
-Suppression de l'historique au redémarrage du navigateur pour rafraîchir la page localhost.
+(Redémarrer le navigateur pour supprimer l'historique permet de rafraîchir la page localhost.)
 
 Si `exit` la même commande ne permet pas de relancer le serveur car le nom Debian existe déjà.<br/>
 Utiliser `docker ps -a` pour lister les conteneurs<br/>
-Entrer dans le conteneur avec `docker exec -ti <nom ou ID du container> /bin/bash`
+Entrer dans le conteneur avec `docker exec -ti <nom ou ID du container> /bin/bash`<br/>
+Le conteneur conserve les modifications effectuées sur la base de données.<br/>
+<br/>
+Voir à sauvegarder le conteneur par la suite.
 
 ### Mise à jour de l'image Docker LAMP
 `apt update`<br/>
