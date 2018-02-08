@@ -40,25 +40,15 @@ Voir toutes les images disponibles avec la commande : `docker images`<br/><br/>
 La console affiche le message suivant :<br/>
 `REPOSITORY | TAG | IMAGE ID | CREATED | SIZE`<br/>
 `none | none | f4e36cb1884b | 11 days ago | 787MB`<br/><br/>
-Lancer l'image :
+
+## Entrer dans le shell de l'image
 `docker run --name Debian -p 80:80 -t -i f4e36cb1884b /bin/bash`<br/>
 La console affiche le message suivant :<br/>
 `f74baae0d858645a5ffe9a8a0547d822a138aced1cd9bb41f11d58f4bc7cd120`<br/>Relancer le serveur :<br/>
 `service apache2 restart`<br/>
 `service mysql restart`<br/><br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur Apache2.<br/>
-Je supprime l'historique du navigateur au redémarrage du navigateur pour forcer la page localhost.
-
-## Entrer dans le shell de l'image
-Voir tous les conteneurs démarrés et les ids de status associés avec la commande : `docker ps`<br/><br/>
-`docker ps`<br/>
-La console affiche le message suivant :<br/>
-`CONTAINER ID | IMAGE | COMMAND | ...`<br/>
-`479cd5744ea8 | c1d0dc8367a4 | "/run.sh" | ...`<br/><br/>
-Entrer dans le shell de l'image :<br/>
-`docker exec -it 479cd5744ea8 bash`<br/>
-La console affiche le message suivant :<br/>
-`root@479cd5744ea8:/#`
+Suppression de l'historique au redémarrage du navigateur pour forcer le rafraîchissement de la page localhost.
 
 ### Mise à jour de l'image Docker LAMP
 `apt update`<br/>
