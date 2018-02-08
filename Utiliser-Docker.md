@@ -47,7 +47,7 @@ La console affiche le message suivant :<br/>
 `service apache2 restart`<br/>
 `service mysql restart`<br/><br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur Apache2.<br/>
-Suppression de l'historique au redémarrage du navigateur pour forcer le rafraîchissement de la page localhost.
+Suppression de l'historique au redémarrage du navigateur pour rafraîchir la page localhost.
 
 ### Mise à jour de l'image Docker LAMP
 `apt update`<br/>
