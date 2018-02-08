@@ -50,8 +50,8 @@ Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serv
 Suppression de l'historique au redémarrage du navigateur pour rafraîchir la page localhost.
 
 Si `exit` la même commande ne permet pas de relancer le serveur car le nom Debian existe déjà.<br/>
-Utiliser docker ps -a pour lister les conteneurs<br/>
-Entrer dans le conteneur avec docker exec -ti <nom ou ID du container> /bin/bash (Vérifier !!!)
+Utiliser `docker ps -a` pour lister les conteneurs<br/>
+Entrer dans le conteneur avec `docker exec -ti <nom ou ID du container> /bin/bash`
 
 ### Mise à jour de l'image Docker LAMP
 `apt update`<br/>
