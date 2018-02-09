@@ -100,3 +100,6 @@ Trouver le nom ( ou l'id ? ) de l'image a sauvegarder avec la commande : `docker
 
 Sauvegarder l'image Docker LAMP et cURL<br/>
 `docker save -o /home/seo/lamp-curl.tar lamp`
+
+# Vérifier le fonctionnement du serveur
+Des scripts pour vérifier le fonctionnement du serveur sont partagés dans le dossier hello.
