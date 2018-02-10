@@ -68,7 +68,7 @@ La console affiche le message suivant :<br/>
 `REPOSITORY | TAG | IMAGE ID | CREATED | SIZE`<br/>
 `none | none | f4e36cb1884b | 11 days ago | 787MB`
 
-## Entrer dans le shell de l'image
+## Entrer dans le shell de l'image importée
 `docker run --name Debian -p 80:80 -t -i f4e36cb1884b /bin/bash`<br/>
 La console affiche le message suivant :<br/>
 `f74baae0d858645a5ffe9a8a0547d822a138aced1cd9bb41f11d58f4bc7cd120`<br/><br/>
@@ -78,7 +78,7 @@ Relancer le serveur :<br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur Apache2.<br/>
 (Redémarrer le navigateur pour supprimer l'historique permet de rafraîchir la page localhost.)
 
-Sortir du shell de l'image Docker Debian avec `exit`.<br/>
+## Sortir du shell de l'image Docker Debian avec `exit`
 La commande précédente ne permet plus de relancer le serveur car le nom Debian existe déjà.<br/>
 Utiliser alors `docker ps -a` pour lister les conteneurs<br/>
 Entrer dans le conteneur avec `docker exec -ti <nom ou ID du container> /bin/bash`<br/>
