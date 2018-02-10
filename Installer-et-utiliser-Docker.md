@@ -1,8 +1,8 @@
 # 0- Installer et utiliser Docker
 ## Installer Docker sur Debian Stretch 9
-Docker est déjà installé cette étape est donc facultative.<br/>
+Docker est déjà installé sur la machine virtuelle. Cette étape est facultative.<br/>
 Dans le dossier `installation` voir le script `0-installer-docker.sh`<br/>
-[Ce script a été utilisé pour installer Docker sur Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/0-installer-docker.sh).
+[Ce script est utilisé pour installer Docker sur l'hôte Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/0-installer-docker.sh).
 
 # 1- Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de Debian, aucun conteneur n'est présent.<br/>
@@ -25,9 +25,12 @@ Dans le dossier `installation` voir le script `1-supprimer-conteneurs-et-images.
 
 # 2- Importer l'image Docker de Debian
 Utilisation de l'image de Debian GNU/Linux 9.3<br/>
+Dans le dossier `installation` voir le script `2-importer-image-debian.sh`<br/>
+[Ce script est utilisé pour importer l'image Docker de Debian Stretch 9.3](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/2-importer-image-debian.sh).<br/>
+
+De façon générale, importer une image Docker a démarrer et a gérer depuis son shell.<br/>
 Importer l'image avec la commande : `docker pull debian`<br/>
-Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
-Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>Une copie de l'image est proposée en local depuis /home/seo/
+Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`
 
 # 3- Mise en place du serveur web
 
@@ -86,14 +89,16 @@ Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serv
 Si `exit` la même commande ne permet pas de relancer le serveur car le nom Debian existe déjà.<br/>
 Utiliser `docker ps -a` pour lister les conteneurs<br/>
 Entrer dans le conteneur avec `docker exec -ti <nom ou ID du container> /bin/bash`<br/>
-Le conteneur conserve les modifications effectuées sur la base de données.<br/>
-<br/>
-Voir plus bas pour la procédure de sauvegarde.<br/><br/>
-Optimiser la sauvegarder du conteneur - TODO.<br/>
+Le conteneur conserve les modifications effectuées sur la base de données.
+
+## Optimiser la sauvegarder du conteneur
 Ici, quelques lignes sont modifiées dans la base de données MariaDB.<br/>
 Le commit du conteneur et la sauvegarde de l'image ajoutent 200Mo à l'image.<br/>
 persistance         latest              beeb2be0d826        40 seconds ago      974MB<br/>
-<none>              <none>              f4e36cb1884b        3 days ago          781MB
+<none>              <none>              f4e36cb1884b        3 days ago          781MB<br/>
+
+Optimiser la sauvegarde des données en utilisant les volumes.<br/>
+A suivre !
 
 # Bibliographie
 Le tutoriel Docker du wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
