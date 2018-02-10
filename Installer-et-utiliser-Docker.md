@@ -46,18 +46,18 @@ Dans le dossier `installation` voir le script `4-installer-joomla.sh`<br/>
 [Ce script est utilisé pour installer Joomla depuis le shell du conteneur](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/4-installer-joomla.sh).
 
 # Sauvegarde de l'image Docker
-Sauvegarder l'image de Debian Stretch 9 Apache2 PHP7.0 MariaDB PHP7.0-cURL Joomla 3.8.5<br/>
+Sauvegarder l'image de Debian Stretch 9.3 modifiée.<br/>
 `docker ps -a`<br/>
-`docker commit -a "zer00cool" -m "Hello Joomla" 9c6dd58f7ea8 debian-stretch-joomla-3.8.5-fr`<br/>
+`docker commit -a "zer00cool" -m "Mon image personnalisée" 9c6dd58f7ea8 debian-stretch-joomla-3.8.5-fr`<br/>
 
 `docker images -a`<br/>
 `docker save -o <chemin> <id ou nom de l'image>`<br/>
 `docker save -o /home/seo/joomla.tar f4e36cb1884b`
 
 # Importer la sauvegarde locale de l'image
-L'image basée sur Debian comprend également :<br/>
-Apache2 PHP7.0 PHP7-cURL MariaDB PHPMyAdmin Joomla.<br/><br/>
-Le chemin de l'image sur la machine virtuelle : /home/seo/debian.tar<br/>
+L'image basée sur Debian comprend les paquets suivants :<br/>
+Apache2 PHP7.0 PHP7-cURL MariaDB PHPMyAdmin<br/><br/>
+Exemple du chemin de l'image sur la machine virtuelle : /home/seo/debian.tar<br/>
 Importer l'image avec la commande : `docker load -i /home/seo/debian.tar`<br/>
 La console affiche le message suivant : `Loaded image ID:<br/>
 sha256:f4e36cb1884bd396485cffe426908fe3d27af4d8b1f6f95aa41f8057efc22cd0
@@ -71,25 +71,27 @@ La console affiche le message suivant :<br/>
 ## Entrer dans le shell de l'image
 `docker run --name Debian -p 80:80 -t -i f4e36cb1884b /bin/bash`<br/>
 La console affiche le message suivant :<br/>
-`f74baae0d858645a5ffe9a8a0547d822a138aced1cd9bb41f11d58f4bc7cd120`<br/>Relancer le serveur :<br/>
+`f74baae0d858645a5ffe9a8a0547d822a138aced1cd9bb41f11d58f4bc7cd120`<br/><br/>
+Relancer le serveur :<br/>
 `service apache2 restart`<br/>
 `service mysql restart`<br/><br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur Apache2.<br/>
 (Redémarrer le navigateur pour supprimer l'historique permet de rafraîchir la page localhost.)
 
-Si `exit` la même commande ne permet pas de relancer le serveur car le nom Debian existe déjà.<br/>
-Utiliser `docker ps -a` pour lister les conteneurs<br/>
+Sortir du shell de l'image Docker Debian avec `exit`.<br/>
+La commande précédente ne permet plus de relancer le serveur car le nom Debian existe déjà.<br/>
+Utiliser alors `docker ps -a` pour lister les conteneurs<br/>
 Entrer dans le conteneur avec `docker exec -ti <nom ou ID du container> /bin/bash`<br/>
-Le conteneur conserve les modifications effectuées sur la base de données.
+Ce conteneur a conservé les modifications effectuées sur la base de données.
 
 ## Optimiser la sauvegarder du conteneur
-Ici, quelques lignes sont modifiées dans la base de données MariaDB.<br/>
-Le commit du conteneur et la sauvegarde de l'image ajoutent 200Mo à l'image.<br/>
+Quelques lignes sont modifiées dans la base de données MariaDB.<br/>
+Le commit du conteneur et la sauvegarde de l'image ajoute 200Mo à l'image.<br/>
 persistance         latest              beeb2be0d826        40 seconds ago      974MB<br/>
 <none>              <none>              f4e36cb1884b        3 days ago          781MB<br/>
 
-Optimiser la sauvegarde des données en utilisant les volumes.<br/>
-A suivre !
+A suivre !<br/>
+Optimiser la sauvegarde des données en utilisant les volumes.
 
 # Bibliographie
 Le tutoriel Docker du wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
