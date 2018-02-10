@@ -8,8 +8,7 @@ Dans le dossier `installation` voir le script `0-installer-docker.sh`<br/>
 Utilisation de l'image de Debian GNU/Linux 9.3<br/>
 Importer l'image avec la commande : `docker pull debian`<br/>
 Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
-Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>Une copie de l'image est proposée en local depuis /home/seo/<br/><br/>
-Tutoriel Docker sur le wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
+Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>Une copie de l'image est proposée en local depuis /home/seo/
 
 # Supprimer conteneurs et images
 Commencer avec un système propre si vous êtes un nouvel utilisateur de Docker.<br/>
@@ -94,3 +93,6 @@ Sauvegarder l'image de Debian Stretch 9 Apache2 PHP7.0 MariaDB PHP7.0-cURL Jooml
 
 # Vérifier le fonctionnement du serveur
 Des scripts pour vérifier le fonctionnement du serveur sont partagés dans le dossier hello.
+
+# Bibliographie
+Le tutoriel Docker du wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
