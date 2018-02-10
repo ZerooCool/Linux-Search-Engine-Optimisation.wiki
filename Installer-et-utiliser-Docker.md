@@ -92,7 +92,7 @@ Sauvegarder l'image de Debian Stretch 9 Apache2 PHP7.0 MariaDB PHP7.0-cURL Jooml
 `docker save -o /home/seo/joomla.tar f4e36cb1884b`
 
 # Vérifier le fonctionnement du serveur
-Des scripts pour vérifier le fonctionnement du serveur sont partagés dans le dossier hello.
+Des scripts pour vérifier le fonctionnement du serveur sont partagés depuis le dossier [hello](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/tree/master/hello).
 
 # Bibliographie
 Le tutoriel Docker du wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
