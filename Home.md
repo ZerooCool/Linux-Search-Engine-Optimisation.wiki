@@ -1,7 +1,7 @@
 # Linux Search Engine Optimisation
 
-Pour télécharger la dernière version de la machine virtuelle : [README](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/blob/master/README.md)
+Télécharger la dernière version de la machine virtuelle en consultant le fichier [README](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/blob/master/README.md).
 
-[Manuel](Manuel)
+[Manuel des outils SEO](Manuel-des-outils-SEO)
 
-[Utiliser Docker](Utiliser-Docker)
+[Installer et utiliser Docker](Installer-et-utiliser-Docker)
