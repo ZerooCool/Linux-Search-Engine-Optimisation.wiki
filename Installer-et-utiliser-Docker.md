@@ -47,6 +47,10 @@ nano curl.php<br/>
 # Vérifier le fonctionnement du serveur
 Des scripts pour vérifier le fonctionnement du serveur sont partagés depuis le dossier [hello](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/tree/master/hello).
 
+# 4- Installer Joomla!
+
+Ajouter le script.
+
 # Sauvegarde de l'image Docker
 Sauvegarder l'image de Debian Stretch 9 Apache2 PHP7.0 MariaDB PHP7.0-cURL Joomla 3.8.5<br/>
 `docker ps -a`<br/>
