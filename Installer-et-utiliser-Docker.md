@@ -9,11 +9,6 @@ Si vous n'avez pas importé l'image de Debian, aucun conteneur n'est présent.<b
 Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
 Vérifier si des conteneurs présents sont démarrés : `docker ps`
 
-## Supprimer conteneurs et images
-Commencer avec un système propre : arrêter et supprimer les conteneurs et les images.<br/>
-Dans le dossier `installation` voir le script `1-supprimer-conteneurs-et-images.sh`<br/>
-[Ce script arrête et supprime les conteneurs et les images](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-conteneurs-et-images.sh).
-
 ## Stopper et supprimer des conteneurs
 Se connecter en super utilisateur : `su`<br/>
 Saisir le mot de passe de l'utilisateur root : OptimisationSEO<br/>
@@ -22,6 +17,11 @@ Supprimer tous les conteneurs existants avec la commande : `docker rm $(docker p
 
 ## Supprimer toutes les images existantes
 Supprimer toutes les images existantes avec la commande <code>docker rmi $(docker images -q)</code>
+
+## Supprimer conteneurs et images
+Commencer avec un système propre : arrêter et supprimer les conteneurs et les images.<br/>
+Dans le dossier `installation` voir le script `1-supprimer-conteneurs-et-images.sh`<br/>
+[Ce script arrête et supprime les conteneurs et les images](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-conteneurs-et-images.sh).
 
 # Mise en place du serveur web
 Utilisation de l'image de Debian GNU/Linux 9.3<br/>
