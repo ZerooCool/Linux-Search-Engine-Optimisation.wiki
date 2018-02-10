@@ -41,7 +41,7 @@ Dans le dossier `installation` voir le script `3-installer-le-serveur-dans-le-co
 # Vérifier le fonctionnement du serveur
 Des scripts pour vérifier le fonctionnement du serveur sont partagés depuis le dossier [hello](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/tree/master/hello).
 
-# 4- Installer Joomla! depuis le shell du conteneur
+# 4- Installer le cms Joomla!
 Dans le dossier `installation` voir le script `4-installer-joomla.sh`<br/>
 [Ce script est utilisé pour installer Joomla depuis le shell du conteneur](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/4-installer-joomla.sh).
 
