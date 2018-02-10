@@ -4,22 +4,21 @@ Docker est déjà installé cette étape est donc facultative.<br/>
 Dans le dossier `installation` voir le script `0-installer-docker.sh`<br/>
 [Ce script a été utilisé pour installer Docker sur Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/0-installer-docker.sh).
 
-## Mise en place du serveur avec la distribution Debian
+# Mise en place du serveur web avec une image Debian
 Utilisation de l'image de Debian GNU/Linux 9.3<br/>
 Importer l'image avec la commande : `docker pull debian`<br/>
 Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
 Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>Une copie de l'image est proposée en local depuis /home/seo/
 
-# Supprimer conteneurs et images
-Commencer avec un système propre si vous êtes un nouvel utilisateur de Docker.<br/>
-Arrêter et supprimer les conteneurs et les images.<br/>
-Importer l'image de sauvegarde proposée en local.<br/>
-En cas de mauvaises manipulations, recommencer cette étape de suppression et d'import.
-
-## Vérifier l'état des conteneurs
+# Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de Debian, aucun conteneur n'est présent.<br/>
 Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
 Vérifier si des conteneurs présents sont démarrés : `docker ps`
+
+## Supprimer conteneurs et images
+Commencer avec un système propre : arrêter et supprimer les conteneurs et les images.<br/>
+Dans le dossier `installation` voir le script `1-supprimer-conteneurs-et-images.sh`<br/>
+[Ce script arrête et supprime les conteneurs et les images](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-conteneurs-et-images.sh).
 
 ## Stopper et supprimer des conteneurs
 Se connecter en super utilisateur : `su`<br/>
