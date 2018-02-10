@@ -78,28 +78,14 @@ nano curl.php<br/>
 `<?php`<br/>
 `echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'`<br/>
 `?>`
-
-## Sauvegarde de l'image Docker modifiée
-Commiter le conteneur Docker LAMP (PHP5) et cURL pour générer un état à sauvegarder.<br/>
-Ouvrir à nouveau le terminal pour ne pas être dans le shell Docker de l'image.<br/>
-Identifier le conteneur a commiter avec la commande : `docker ps -a`<br/>
-
+# Sauvegarde de l'image Docker
+Sauvegarder l'image de Debian Stretch 9 Apache2 PHP7.0 MariaDB PHP7.0-cURL Joomla 3.8.5<br/>
 `docker ps -a`<br/>
-`CONTAINER ID | IMAGE | COMMAND ...`<br/>
-`479cd5744ea8 | c1d0dc8367a4 | "/run.sh" ...`<br/>
-
-Lancer le commit du conteneur avec la commande type : `docker commit -a "Auteur" -m "message optionnel" <ID du conteneur ou nom> <Tag à donner à l'image>`<br/><br/>
-Lancer le commit du conteneur avec la commande :<br/>
-`docker commit -a "kalamity" -m "sauvegarde" 479cd5744ea8 lamp`
-<br/><br/>
-Trouver le nom ( ou l'id ? ) de l'image a sauvegarder avec la commande : `docker images -a`<br/>
+`docker commit -a "zer00cool" -m "Hello Joomla" 9c6dd58f7ea8 debian-stretch-joomla-3.8.5-fr`<br/>
 
 `docker images -a`<br/>
-`lamp | latest | 4eedb51afd9b | 3 minutes ago | 913MB`<br/>
-`none | none | c1d0dc8367a4 | 11 days ago | 787MB`<br/>
-
-Sauvegarder l'image Docker LAMP et cURL<br/>
-`docker save -o /home/seo/lamp-curl.tar lamp`
+`docker save -o <chemin> <id ou nom de l'image>`<br/>
+`docker save -o /home/seo/joomla.tar f4e36cb1884b`
 
 # Vérifier le fonctionnement du serveur
 Des scripts pour vérifier le fonctionnement du serveur sont partagés dans le dossier hello.
