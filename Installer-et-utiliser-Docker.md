@@ -4,12 +4,6 @@ Docker est déjà installé cette étape est donc facultative.<br/>
 Dans le dossier `installation` voir le script `0-installer-docker.sh`<br/>
 [Ce script a été utilisé pour installer Docker sur Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/0-installer-docker.sh).
 
-# Mise en place du serveur web avec une image Debian
-Utilisation de l'image de Debian GNU/Linux 9.3<br/>
-Importer l'image avec la commande : `docker pull debian`<br/>
-Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
-Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>Une copie de l'image est proposée en local depuis /home/seo/
-
 # Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de Debian, aucun conteneur n'est présent.<br/>
 Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
@@ -28,6 +22,12 @@ Supprimer tous les conteneurs existants avec la commande : `docker rm $(docker p
 
 ## Supprimer toutes les images existantes
 Supprimer toutes les images existantes avec la commande <code>docker rmi $(docker images -q)</code>
+
+# Mise en place du serveur web
+Utilisation de l'image de Debian GNU/Linux 9.3<br/>
+Importer l'image avec la commande : `docker pull debian`<br/>
+Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
+Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>Une copie de l'image est proposée en local depuis /home/seo/
 
 # Importer la sauvegarde locale de l'image
 L'image basée sur Debian comprend également :<br/>
