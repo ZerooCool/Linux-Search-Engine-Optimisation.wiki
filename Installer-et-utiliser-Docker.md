@@ -26,15 +26,17 @@ Dans le dossier `installation` voir le script `1-supprimer-conteneurs-et-images.
 # 2- Importer l'image Docker de Debian
 Utilisation de l'image de Debian GNU/Linux 9.3<br/>
 Dans le dossier `installation` voir le script `2-importer-image-debian.sh`<br/>
-[Ce script est utilisé pour importer l'image Docker de Debian Stretch 9.3](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/2-importer-image-debian.sh).<br/>
+[Ce script est utilisé pour importer l'image Docker de Debian Stretch 9.3](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/2-importer-image-debian.sh).
 
-De façon générale, importer une image Docker a démarrer et a gérer depuis son shell.<br/>
+## Utilisation générale
+Importer une image Docker, démarrer l'image, gérer le conteneur depuis son shell.<br/>
 Importer l'image avec la commande : `docker pull debian`<br/>
-Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`
+Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
+Installer les paquets nécessaires depuis le shell du conteneur.
 
-# 3- Mise en place du serveur web
-
-Ajouter le script ici.
+# 3- Installer le serveur web dans le conteneur
+Dans le dossier `installation` voir le script `3-installer-le-serveur-dans-le-conteneur.sh`<br/>
+[Ce script est utilisé pour installer le serveur web depuis le shell du conteneur](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/3-installer-le-serveur-dans-le-conteneur.sh).
 
 ## Modifier la page d'accueil du serveur LAMP
 Les fichiers du site par défaut une fois connecté à l'image Docker : `cd /var/www/html`<br/>
