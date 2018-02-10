@@ -38,17 +38,6 @@ Installer les paquets nécessaires depuis le shell du conteneur.
 Dans le dossier `installation` voir le script `3-installer-le-serveur-dans-le-conteneur.sh`<br/>
 [Ce script est utilisé pour installer le serveur web depuis le shell du conteneur](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/3-installer-le-serveur-dans-le-conteneur.sh).
 
-## Modifier la page d'accueil du serveur LAMP
-Les fichiers du site par défaut une fois connecté à l'image Docker : `cd /var/www/html`<br/>
-Lister les fichiers : `ls`<br/><br/>
-Ajouter maintenant les scripts php nécessaires.<br/><br/>
-Tester si cURL est bien activé avec un script PHP dans le fichier curl.php<br/>
-touch curl.php<br/>
-nano curl.php<br/>
-`<?php`<br/>
-`echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'`<br/>
-`?>`
-
 # Vérifier le fonctionnement du serveur
 Des scripts pour vérifier le fonctionnement du serveur sont partagés depuis le dossier [hello](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/tree/master/hello).
 
