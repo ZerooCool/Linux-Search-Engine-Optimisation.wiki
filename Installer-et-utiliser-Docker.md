@@ -1,7 +1,8 @@
 # Installer et utiliser Docker
 ## Installer Docker sur Debian Stretch 9
+Docker est déjà installé cette étape est donc facultative.<br/>
 Dans le dossier `installation` voir le script `0-installer-docker.sh`<br/>
-[Utiliser ce script pour installer Docker sur Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/0-installer-docker.sh).
+[Ce script a été utilisé pour installer Docker sur Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/0-installer-docker.sh).
 
 ## Mise en place du serveur avec la distribution Debian
 Utilisation de l'image de Debian GNU/Linux 9.3<br/>
