@@ -1,10 +1,10 @@
-# Installer et utiliser Docker
+# 0- Installer et utiliser Docker
 ## Installer Docker sur Debian Stretch 9
 Docker est déjà installé cette étape est donc facultative.<br/>
 Dans le dossier `installation` voir le script `0-installer-docker.sh`<br/>
 [Ce script a été utilisé pour installer Docker sur Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/0-installer-docker.sh).
 
-# Vérifier l'état des conteneurs
+# 1- Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de Debian, aucun conteneur n'est présent.<br/>
 Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
 Vérifier si des conteneurs présents sont démarrés : `docker ps`
@@ -23,11 +23,38 @@ Commencer avec un système propre : arrêter et supprimer les conteneurs et les 
 Dans le dossier `installation` voir le script `1-supprimer-conteneurs-et-images.sh`<br/>
 [Ce script arrête et supprime les conteneurs et les images](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-conteneurs-et-images.sh).
 
-# Mise en place du serveur web
+# 2- Importer l'image Docker de Debian
 Utilisation de l'image de Debian GNU/Linux 9.3<br/>
 Importer l'image avec la commande : `docker pull debian`<br/>
 Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
 Cette image peut être modifiée puis sauvegardée a un état personnalisé.<br/>Une copie de l'image est proposée en local depuis /home/seo/
+
+# 3- Mise en place du serveur web
+
+Ajouter le script ici.
+
+## Modifier la page d'accueil du serveur LAMP
+Les fichiers du site par défaut une fois connecté à l'image Docker : `cd /var/www/html`<br/>
+Lister les fichiers : `ls`<br/><br/>
+Ajouter maintenant les scripts php nécessaires.<br/><br/>
+Tester si cURL est bien activé avec un script PHP dans le fichier curl.php<br/>
+touch curl.php<br/>
+nano curl.php<br/>
+`<?php`<br/>
+`echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'`<br/>
+`?>`
+
+# Vérifier le fonctionnement du serveur
+Des scripts pour vérifier le fonctionnement du serveur sont partagés depuis le dossier [hello](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/tree/master/hello).
+
+# Sauvegarde de l'image Docker
+Sauvegarder l'image de Debian Stretch 9 Apache2 PHP7.0 MariaDB PHP7.0-cURL Joomla 3.8.5<br/>
+`docker ps -a`<br/>
+`docker commit -a "zer00cool" -m "Hello Joomla" 9c6dd58f7ea8 debian-stretch-joomla-3.8.5-fr`<br/>
+
+`docker images -a`<br/>
+`docker save -o <chemin> <id ou nom de l'image>`<br/>
+`docker save -o /home/seo/joomla.tar f4e36cb1884b`
 
 # Importer la sauvegarde locale de l'image
 L'image basée sur Debian comprend également :<br/>
@@ -63,35 +90,6 @@ Ici, quelques lignes sont modifiées dans la base de données MariaDB.<br/>
 Le commit du conteneur et la sauvegarde de l'image ajoutent 200Mo à l'image.<br/>
 persistance         latest              beeb2be0d826        40 seconds ago      974MB<br/>
 <none>              <none>              f4e36cb1884b        3 days ago          781MB
-
-### Mise à jour de l'image par défaut Docker debian
-`apt update`<br/>
-`apt upgrade`
-
-### Installation du paquet cURL
-`apt install php5-curl`
-
-### Modifier la page d'accueil du serveur LAMP
-Les fichiers du site par défaut une fois connecté à l'image Docker : `cd /var/www/html`<br/>
-Lister les fichiers : `ls`<br/><br/>
-Ajouter maintenant les scripts php nécessaires.<br/><br/>
-Tester si cURL est bien activé avec un script PHP dans le fichier curl.php<br/>
-touch curl.php<br/>
-nano curl.php<br/>
-`<?php`<br/>
-`echo 'Curl : ', function_exists('curl_version') ? 'Enabled' : 'Disabled'`<br/>
-`?>`
-# Sauvegarde de l'image Docker
-Sauvegarder l'image de Debian Stretch 9 Apache2 PHP7.0 MariaDB PHP7.0-cURL Joomla 3.8.5<br/>
-`docker ps -a`<br/>
-`docker commit -a "zer00cool" -m "Hello Joomla" 9c6dd58f7ea8 debian-stretch-joomla-3.8.5-fr`<br/>
-
-`docker images -a`<br/>
-`docker save -o <chemin> <id ou nom de l'image>`<br/>
-`docker save -o /home/seo/joomla.tar f4e36cb1884b`
-
-# Vérifier le fonctionnement du serveur
-Des scripts pour vérifier le fonctionnement du serveur sont partagés depuis le dossier [hello](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/tree/master/hello).
 
 # Bibliographie
 Le tutoriel Docker du wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
