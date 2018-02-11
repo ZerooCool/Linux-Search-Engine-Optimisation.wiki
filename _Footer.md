@@ -1,1 +1,1 @@
-[Retrouver d'autres articles depuis le wiki du HackerSpace Visionduweb](https://www.visionduweb.eu/wiki/index.php?title=Sp%C3%A9cial:Toutes_les_pages).
+[Retrouver d'autres articles sur les technologies informatiques depuis le wiki de Visionduweb](https://www.visionduweb.eu/wiki/index.php?title=Sp%C3%A9cial:Toutes_les_pages).
