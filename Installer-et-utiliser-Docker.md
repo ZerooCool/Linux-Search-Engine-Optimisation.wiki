@@ -1,7 +1,6 @@
-# Utiliser le menu pour l'installation
-[Ce script lance un menu pour installer Docker sur Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/00-menu.sh).<br/>
-
-Charger puis démarrer ce script à l'aide de votre terminal.<br/>
+# Utiliser le menu pour installer Docker
+Charger et démarrer le menu depuis un terminal.<br/>
+L'installation assistée peut démarrer.<br/><br/>
 cd /home/<br/>
 wget https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/00-menu.sh<br/>
 sh 00-menu.sh
