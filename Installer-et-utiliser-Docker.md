@@ -3,7 +3,7 @@
 
 Charger puis démarrer ce script à l'aide de votre terminal.<br/>
 cd /home/<br/>
-wget https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/00-menu.sh
+wget https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/00-menu.sh<br/>
 sh 00-menu.sh
 
 # 1- Installer et utiliser Docker
