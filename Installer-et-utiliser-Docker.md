@@ -1,8 +1,16 @@
-# 0- Installer et utiliser Docker
+# Utiliser le menu pour l'installation
+[Ce script lance un menu pour installer Docker sur Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/00-menu.sh).<br/>
+
+Charger puis démarrer ce script à l'aide de votre terminal.<br/>
+cd /home/<br/>
+wget https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/00-menu.sh
+sh 00-menu.sh
+
+# 1- Installer et utiliser Docker
 ## Installer Docker sur Debian Stretch 9
 Docker est déjà installé sur la machine virtuelle. Cette étape est facultative.<br/>
 Dans le dossier `installation` voir le script `0-installer-docker.sh`<br/>
-[Ce script est utilisé pour installer Docker sur l'hôte Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/0-installer-docker.sh).
+[Ce script est utilisé pour installer Docker sur l'hôte Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-installer-docker.sh).
 
 # 1- Vérifier l'état des conteneurs
 Si vous n'avez pas importé l'image de Debian, aucun conteneur n'est présent.<br/>
@@ -22,6 +30,9 @@ Supprimer toutes les images existantes avec la commande <code>docker rmi $(docke
 Commencer avec un système propre : arrêter et supprimer les conteneurs et les images.<br/>
 Dans le dossier `installation` voir le script `1-supprimer-conteneurs-et-images.sh`<br/>
 [Ce script arrête et supprime les conteneurs et les images](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-conteneurs-et-images.sh).
+
+# 1- Supprimer Docker
+[Ce script est utilisé pour supprimer Docker de Debian Stretch 9.3](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-docker.sh).
 
 # 2- Importer l'image Docker de Debian
 Utilisation de l'image de Debian GNU/Linux 9.3<br/>
