@@ -7,8 +7,7 @@ sh 00-menu.sh
 
 # 1- Installer et utiliser Docker
 ## Installer Docker sur Debian Stretch 9
-Docker est déjà installé sur la machine virtuelle. Cette étape est facultative.<br/>
-Dans le dossier `installation` voir le script `0-installer-docker.sh`<br/>
+Dans le dossier `installation` voir le script `1-installer-docker.sh`<br/>
 [Ce script est utilisé pour installer Docker sur l'hôte Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-installer-docker.sh).
 
 # 1- Vérifier l'état des conteneurs
