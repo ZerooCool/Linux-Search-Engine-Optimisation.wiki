@@ -85,9 +85,10 @@ Relancer le serveur :<br/>
 `service apache2 restart`<br/>
 `service mysql restart`<br/><br/>
 Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serveur Apache2.<br/>
-(Redémarrer le navigateur pour supprimer l'historique permet de rafraîchir la page localhost.)
+Supprimer l'historique du navigateur permet de rafraîchir la page localhost.<br/>
 
-## Sortir du shell de l'image Docker Debian avec exit
+Sortir du shell de l'image Docker Debian avec exit
+## Entrer à nouveau dans un conteneur
 La commande précédente `docker run --name Debian -p 80:80 -t -i f4e36cb1884b /bin/bash` ne permet plus de relancer le serveur car le nom Debian existe déjà.<br/>
 Utiliser alors `docker ps -a` pour lister les conteneurs<br/>
 Entrer dans le conteneur avec `docker exec -ti <nom ou ID du container> /bin/bash`<br/>
