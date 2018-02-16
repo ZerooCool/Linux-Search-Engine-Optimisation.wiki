@@ -44,7 +44,13 @@ Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur r
 Lancer la suppression des conteneurs et des images : `sh 1-supprimer-conteneurs-et-images.sh`
 
 # 3- Supprimer Docker
-[Ce script est utilisé pour supprimer Docker de Debian Stretch 9.3](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-docker.sh).
+Supprimer Docker de l'hôte Debian en cas d'erreur critique pour le réinstaller avec l'option 1 du menu.<br/>
+Utiliser l'option 3 du menu pour supprimer Docker.<br/>
+Sinon, charger puis exécuter le script de suppression de Docker.<br/>
+`cd /home/votre-utilisateur/`<br/>
+`curl https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-docker.sh > 1-supprimer-docker.sh`<br/>
+Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : `OptimisationSEO`<br/>
+Lancer la suppression de Docker : `sh 1-supprimer-docker.sh`
 
 # 4- Importer l'image Docker de Debian
 Utilisation de l'image de Debian GNU/Linux 9.3<br/>
