@@ -65,7 +65,10 @@ Installer les paquets de votre choix depuis le shell du conteneur.
 
 # 5- Installer le serveur web dans le conteneur
 Dans le dossier `installation` voir le script `3-installer-le-serveur-dans-le-conteneur.sh`<br/>
-[Ce script est utilisé pour installer le serveur web depuis le shell du conteneur](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/3-installer-le-serveur-dans-le-conteneur.sh).
+[Ce script est utilisé pour installer le serveur web depuis le shell du conteneur](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/3-installer-le-serveur-dans-le-conteneur.sh).<br/>
+
+L'image basée sur Debian comprend les paquets suivants :<br/>
+Apache2 PHP7.0 PHP7-cURL MariaDB PHPMyAdmin Nano Wget
 
 # Vérifier le fonctionnement du serveur
 Des scripts pour vérifier le fonctionnement du serveur sont partagés depuis le dossier [hello](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/tree/master/hello).
@@ -85,10 +88,7 @@ Sauvegarder l'image Docker.<br/>
 
 `docker images -a`<br/>
 `docker save -o <chemin> <id ou nom de l'image>`<br/>
-`docker save -o /home/seo/joomla.tar f4e36cb1884b`<br/>
-
-L'image basée sur Debian comprend les paquets suivants :<br/>
-Apache2 PHP7.0 PHP7-cURL MariaDB PHPMyAdmin
+`docker save -o /home/seo/joomla.tar f4e36cb1884b`
 
 # 10- Importer la sauvegarde locale de l'image
 Exemple du chemin de l'image sur la machine virtuelle : /home/seo/debian.tar<br/>
