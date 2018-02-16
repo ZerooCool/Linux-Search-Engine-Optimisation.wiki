@@ -43,10 +43,10 @@ Sinon, charger puis exécuter le script d'arrêt et de suppression des conteneur
 Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : `OptimisationSEO`<br/>
 Lancer la suppression des conteneurs et des images : `sh 1-supprimer-conteneurs-et-images.sh`
 
-# 1- Supprimer Docker
+# 3- Supprimer Docker
 [Ce script est utilisé pour supprimer Docker de Debian Stretch 9.3](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-docker.sh).
 
-# 2- Importer l'image Docker de Debian
+# 4- Importer l'image Docker de Debian
 Utilisation de l'image de Debian GNU/Linux 9.3<br/>
 Dans le dossier `installation` voir le script `2-importer-image-debian.sh`<br/>
 [Ce script est utilisé pour importer l'image Docker de Debian Stretch 9.3](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/2-importer-image-debian.sh).
@@ -57,14 +57,14 @@ Importer l'image avec la commande : `docker pull debian`<br/>
 Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
 Installer les paquets nécessaires depuis le shell du conteneur.
 
-# 3- Installer le serveur web dans le conteneur
+# 5- Installer le serveur web dans le conteneur
 Dans le dossier `installation` voir le script `3-installer-le-serveur-dans-le-conteneur.sh`<br/>
 [Ce script est utilisé pour installer le serveur web depuis le shell du conteneur](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/3-installer-le-serveur-dans-le-conteneur.sh).
 
 # Vérifier le fonctionnement du serveur
 Des scripts pour vérifier le fonctionnement du serveur sont partagés depuis le dossier [hello](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/tree/master/hello).
 
-# 4- Installer le cms Joomla!
+# 6- Installer le cms Joomla!
 Dans le dossier `installation` voir le script `4-installer-joomla.sh`<br/>
 [Ce script est utilisé pour installer Joomla depuis le shell du conteneur](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/4-installer-joomla.sh).
 
