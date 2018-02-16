@@ -1,6 +1,7 @@
 # Utiliser le menu pour installer Docker
 Utiliser le menu d'installation assistée.<br/>
 Le script du menu peut être placé dans le répertoire de votre choix.<br/>
+Le script du menu va créer un dossier `installeur` dans le répertoire utilisateur.<br/>
 
 Charger puis démarrer le script du menu depuis un terminal.<br/>
 `cd /home/votre-utilisateur/`<br/>
