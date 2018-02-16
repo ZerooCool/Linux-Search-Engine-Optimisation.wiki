@@ -21,8 +21,7 @@ Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
 Vérifier si des conteneurs présents sont démarrés : `docker ps`
 
 ## Stopper et supprimer des conteneurs
-Se connecter en super utilisateur : `su`<br/>
-Saisir le mot de passe de l'utilisateur root : OptimisationSEO<br/>
+Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : OptimisationSEO<br/>
 Stopper tous les conteneurs avec la commande : `docker stop $(docker ps -a -q)`<br/>
 Supprimer tous les conteneurs existants avec la commande : `docker rm $(docker ps -a -q)`<br/>
 
