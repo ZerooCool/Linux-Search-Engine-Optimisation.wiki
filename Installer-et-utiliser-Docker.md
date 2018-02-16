@@ -2,7 +2,7 @@
 Utiliser le menu d'installation assistée.<br/>
 Le script du menu peut être placé dans le répertoire de votre choix.<br/>
 
-Charger puis démarrer le script du menu depuis le terminal GNU/Linux.<br/>
+Charger puis démarrer le script du menu.<br/>
 `cd /home/votre-utilisateur/`<br/>
 `curl https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/00-menu.sh > 00-menu.sh`<br/>
 Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : OptimisationSEO<br/>
@@ -14,7 +14,7 @@ Choisir l'option souhaitée dans le menu affiché.
 # 1- Installer et utiliser Docker
 ## Installer Docker sur Debian Stretch 9
 Utiliser l'option 1 du menu pour une installation assistée de Docker.<br/>
-Sinon, charger puis exécuter le script d'installation de Docker depuis le terminal GNU/Linux.<br/>
+Sinon, charger puis exécuter le script d'installation de Docker.<br/>
 `cd /home/votre-utilisateur/`<br/>
 `curl https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-installer-docker.sh > 1-installer-docker.sh`<br/>
 Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : OptimisationSEO<br/>
@@ -34,9 +34,13 @@ Supprimer tous les conteneurs existants avec la commande : `docker rm $(docker p
 Supprimer toutes les images existantes avec la commande <code>docker rmi $(docker images -q)</code>
 
 # 2- Supprimer les conteneurs et les images
-Commencer avec un système propre : arrêter et supprimer les conteneurs et les images.<br/>
-Dans le dossier `installation` voir le script `1-supprimer-conteneurs-et-images.sh`<br/>
-[Ce script arrête et supprime les conteneurs et les images](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-conteneurs-et-images.sh).
+Pour commencer avec un système propre : arrêter et supprimer les conteneurs et les images.<br/>
+Utiliser l'option 2 du menu pour arrêter et supprimer les conteneurs et les images.<br/>
+Sinon, charger puis exécuter le script d'arrêt et de suppression des conteneurs et des images.<br/>
+`cd /home/votre-utilisateur/`<br/>
+`curl https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-conteneurs-et-images.sh > 1-supprimer-conteneurs-et-images.sh`<br/>
+Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : `OptimisationSEO`<br/>
+Lancer la suppression des conteneurs et des images : `sh 1-supprimer-conteneurs-et-images.sh`
 
 # 1- Supprimer Docker
 [Ce script est utilisé pour supprimer Docker de Debian Stretch 9.3](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-docker.sh).
