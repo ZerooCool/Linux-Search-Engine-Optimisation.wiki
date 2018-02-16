@@ -10,7 +10,6 @@ Le script du menu va créer un dossier `installeur` dans le répertoire utilisat
 Choisir l'option souhaitée dans le menu affiché.
 
 # 1- Installer Docker
-## Installer Docker sur Debian Stretch 9
 Installer Docker pour pouvoir travailler avec des images et des conteneurs.<br/>
 Utiliser l'option 1 du menu pour une installation assistée de Docker.<br/>
 Sinon, charger puis exécuter le script d'installation de Docker.<br/>
@@ -19,17 +18,17 @@ Sinon, charger puis exécuter le script d'installation de Docker.<br/>
 Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : OptimisationSEO<br/>
 Lancer l'installation de Docker sur l'hôte Debian Stretch 9 : `sh 1-installer-docker.sh`
 
-### Vérifier si des conteneurs existent
+## Vérifier si des conteneurs existent
 Si vous n'avez pas importé l'image de Debian, aucun conteneur ne devrait être présent.<br/>
 Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
 Vérifier si des conteneurs présents sont démarrés : `docker ps`
 
-### Stopper et supprimer des conteneurs
+## Stopper et supprimer des conteneurs
 Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : OptimisationSEO<br/>
 Stopper tous les conteneurs avec la commande : `docker stop $(docker ps -a -q)`<br/>
 Supprimer tous les conteneurs existants avec la commande : `docker rm $(docker ps -a -q)`<br/>
 
-### Supprimer toutes les images existantes
+## Supprimer toutes les images existantes
 Supprimer toutes les images existantes avec la commande <code>docker rmi $(docker images -q)</code>
 
 # 2- Supprimer les conteneurs et les images
@@ -59,11 +58,10 @@ Sinon, charger puis exécuter le script pour importer l'image Docker de Debian.<
 Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : `OptimisationSEO`<br/>
 Lancer l'importation de l'image Docker de Debian: `2-importer-image-debian.sh`
 
-### Utilisation générale
-Démarrer l'image importée, entrer dans le shell du conteneur.<br/>
-Importer l'image avec la commande : `docker pull debian`<br/>
-Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
-Installer les paquets nécessaires depuis le shell du conteneur.
+## Utilisation générale
+Démarrer l'image importée et entrer dans le shell du conteneur.<br/>
+`docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
+Installer les paquets de votre choix depuis le shell du conteneur.
 
 # 5- Installer le serveur web dans le conteneur
 Dans le dossier `installation` voir le script `3-installer-le-serveur-dans-le-conteneur.sh`<br/>
