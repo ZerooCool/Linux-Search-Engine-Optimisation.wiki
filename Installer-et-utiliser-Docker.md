@@ -13,6 +13,7 @@ Choisir l'option souhaitée dans le menu affiché.
 
 # 1- Installer et utiliser Docker
 ## Installer Docker sur Debian Stretch 9
+Installer Docker pour pouvoir travailler avec des images et des conteneurs.
 Utiliser l'option 1 du menu pour une installation assistée de Docker.<br/>
 Sinon, charger puis exécuter le script d'installation de Docker.<br/>
 `cd /home/votre-utilisateur/`<br/>
