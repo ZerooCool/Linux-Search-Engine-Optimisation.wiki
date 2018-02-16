@@ -51,9 +51,13 @@ Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur r
 Lancer la suppression de Docker : `sh 1-supprimer-docker.sh`
 
 # 4- Importer l'image Docker de Debian
-Utilisation de l'image de Debian GNU/Linux 9.3<br/>
-Dans le dossier `installation` voir le script `2-importer-image-debian.sh`<br/>
-[Ce script est utilisé pour importer l'image Docker de Debian Stretch 9.3](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/2-importer-image-debian.sh).
+Importer l'image Docker officielle de Debian GNU/Linux 9.3.<br/>
+Utiliser l'option 4 du menu pour importer l'image Docker de Debian.<br/>
+Sinon, charger puis exécuter le script pour importer l'image Docker de Debian.<br/>
+`cd /home/votre-utilisateur/`<br/>
+`curl https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/2-importer-image-debian.sh > 2-importer-image-debian.sh`<br/>
+Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : `OptimisationSEO`<br/>
+Lancer l'importation de l'image Docker de Debian: `2-importer-image-debian.sh`
 
 ## Utilisation générale
 Importer une image Docker, démarrer l'image, gérer le conteneur depuis son shell.<br/>
