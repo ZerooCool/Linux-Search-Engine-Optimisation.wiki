@@ -78,18 +78,19 @@ Dans le dossier `installation` voir le script `4-installer-joomla.sh`<br/>
 
 # 8- Installer l'ERP Dolibarr
 
-# Sauvegarde de l'image Docker
-Sauvegarder l'image de Debian Stretch 9.3 modifiée.<br/>
+# 9- Sauvegarde de l'image Docker
+Sauvegarder l'image Docker.<br/>
 `docker ps -a`<br/>
 `docker commit -a "zer00cool" -m "Mon image personnalisée" 9c6dd58f7ea8 debian-stretch-joomla-3.8.5-fr`<br/>
 
 `docker images -a`<br/>
 `docker save -o <chemin> <id ou nom de l'image>`<br/>
-`docker save -o /home/seo/joomla.tar f4e36cb1884b`
+`docker save -o /home/seo/joomla.tar f4e36cb1884b`<br/>
 
-# Importer la sauvegarde locale de l'image
 L'image basée sur Debian comprend les paquets suivants :<br/>
-Apache2 PHP7.0 PHP7-cURL MariaDB PHPMyAdmin<br/><br/>
+Apache2 PHP7.0 PHP7-cURL MariaDB PHPMyAdmin
+
+# 10- Importer la sauvegarde locale de l'image
 Exemple du chemin de l'image sur la machine virtuelle : /home/seo/debian.tar<br/>
 Importer l'image avec la commande : `docker load -i /home/seo/debian.tar`<br/>
 La console affiche le message suivant : `Loaded image ID:<br/>
