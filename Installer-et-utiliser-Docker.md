@@ -1,7 +1,5 @@
-# Utiliser le menu pour installer Docker
-Utiliser le menu d'installation assistée.<br/>
+# Utiliser le menu d'installation assistée
 Le script du menu peut être placé dans le répertoire de votre choix.<br/>
-
 Charger puis démarrer le script du menu.<br/>
 `cd /home/votre-utilisateur/`<br/>
 `curl https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/00-menu.sh > 00-menu.sh`<br/>
