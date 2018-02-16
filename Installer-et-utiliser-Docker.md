@@ -2,18 +2,22 @@
 Utiliser le menu d'installation assistée.<br/>
 Le script du menu peut être placé dans le répertoire de votre choix.<br/>
 
-Charger puis démarrer le script du menu depuis un terminal.<br/>
+Charger puis démarrer le script du menu depuis le terminal GNU/Linux.<br/>
 `cd /home/votre-utilisateur/`<br/>
 `curl https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/00-menu.sh > 00-menu.sh`<br/>
-`sh 00-menu.sh`<br/>
+Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : OptimisationSEO<br/>
+Lancer le menu : `sh 00-menu.sh`<br/>
 
 Le script du menu va créer un dossier `installeur` dans le répertoire utilisateur.<br/>
 Choisir l'option souhaitée dans le menu affiché.
 
 # 1- Installer et utiliser Docker
 ## Installer Docker sur Debian Stretch 9
-Voir le script `1-installer-docker.sh` depuis le dossier `installation` du repo de Github.<br/> 
-[Ce script est utilisé pour installer Docker sur l'hôte Debian Stretch 9](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-installer-docker.sh).
+Charger puis démarrer le script pour installer Docker depuis le terminal GNU/Linux.<br/>
+`cd /home/votre-utilisateur/`<br/>
+`curl https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-installer-docker.sh > 1-installer-docker.sh`<br/>
+Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : OptimisationSEO<br/>
+Lancer l'installation de Docker sur l'hôte Debian Stretch 9 : `1-installer-docker.sh`
 
 ## 1- Vérifier si des conteneurs existent
 Si vous n'avez pas importé l'image de Debian, aucun conteneur ne devrait être présent.<br/>
