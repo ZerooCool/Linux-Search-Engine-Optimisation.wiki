@@ -59,8 +59,8 @@ Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur r
 Lancer l'importation de l'image Docker de Debian: `2-importer-image-debian.sh`
 
 ## Utilisation générale
-Démarrer l'image importée et entrer dans le shell du conteneur.<br/>
-`docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
+Importer l'image Docker Debian : `docker pull debian`<br/>
+Entrer dans le shell du conteneur : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
 Installer les paquets de votre choix depuis le shell du conteneur.
 
 # 5- Installer le serveur web dans le conteneur
@@ -70,9 +70,13 @@ Dans le dossier `installation` voir le script `3-installer-le-serveur-dans-le-co
 # Vérifier le fonctionnement du serveur
 Des scripts pour vérifier le fonctionnement du serveur sont partagés depuis le dossier [hello](https://github.com/ZerooCool/Linux-Search-Engine-Optimisation/tree/master/hello).
 
-# 6- Installer le cms Joomla!
+# 6- Installer le CMS Joomla!
 Dans le dossier `installation` voir le script `4-installer-joomla.sh`<br/>
 [Ce script est utilisé pour installer Joomla depuis le shell du conteneur](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/4-installer-joomla.sh).
+
+# 7- Installer le CMS Wordpress
+
+# 8- Installer l'ERP Dolibarr
 
 # Sauvegarde de l'image Docker
 Sauvegarder l'image de Debian Stretch 9.3 modifiée.<br/>
