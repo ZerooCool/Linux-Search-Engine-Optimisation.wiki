@@ -20,7 +20,7 @@ Sinon, charger puis exécuter le script d'installation de Docker depuis le termi
 Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : OptimisationSEO<br/>
 Lancer l'installation de Docker sur l'hôte Debian Stretch 9 : `sh 1-installer-docker.sh`
 
-## 1- Vérifier si des conteneurs existent
+## Vérifier si des conteneurs existent
 Si vous n'avez pas importé l'image de Debian, aucun conteneur ne devrait être présent.<br/>
 Vérifier si des conteneurs présents sont arrêtés : `docker ps -a`<br/>
 Vérifier si des conteneurs présents sont démarrés : `docker ps`
@@ -33,7 +33,7 @@ Supprimer tous les conteneurs existants avec la commande : `docker rm $(docker p
 ## Supprimer toutes les images existantes
 Supprimer toutes les images existantes avec la commande <code>docker rmi $(docker images -q)</code>
 
-## Supprimer conteneurs et images
+# 2- Supprimer les conteneurs et les images
 Commencer avec un système propre : arrêter et supprimer les conteneurs et les images.<br/>
 Dans le dossier `installation` voir le script `1-supprimer-conteneurs-et-images.sh`<br/>
 [Ce script arrête et supprime les conteneurs et les images](https://raw.githubusercontent.com/ZerooCool/Linux-Search-Engine-Optimisation/master/installation/1-supprimer-conteneurs-et-images.sh).
