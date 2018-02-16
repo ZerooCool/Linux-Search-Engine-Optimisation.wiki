@@ -59,8 +59,8 @@ Sinon, charger puis exécuter le script pour importer l'image Docker de Debian.<
 Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur root : `OptimisationSEO`<br/>
 Lancer l'importation de l'image Docker de Debian: `2-importer-image-debian.sh`
 
-## Utilisation générale
-Importer une image Docker, démarrer l'image, gérer le conteneur depuis son shell.<br/>
+### Utilisation générale
+Démarrer l'image importée, entrer dans le shell du conteneur.<br/>
 Importer l'image avec la commande : `docker pull debian`<br/>
 Démarrer Debian : `docker run --name Debian -p 80:80 -t -i debian /bin/bash`<br/>
 Installer les paquets nécessaires depuis le shell du conteneur.
