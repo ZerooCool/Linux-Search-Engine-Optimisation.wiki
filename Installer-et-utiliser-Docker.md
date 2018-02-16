@@ -44,7 +44,7 @@ Se connecter en super utilisateur : `su` avec le mot de passe de l'utilisateur r
 Lancer la suppression des conteneurs et des images : `sh 1-supprimer-conteneurs-et-images.sh`
 
 # 3- Supprimer Docker
-Supprimer Docker de l'hôte Debian en cas d'erreur critique pour le réinstaller avec l'option 1 du menu.<br/>
+Supprimer Docker en cas d'erreur critique pour le réinstaller avec l'option 1 du menu.<br/>
 Utiliser l'option 3 du menu pour supprimer Docker.<br/>
 Sinon, charger puis exécuter le script de suppression de Docker.<br/>
 `cd /home/votre-utilisateur/`<br/>
