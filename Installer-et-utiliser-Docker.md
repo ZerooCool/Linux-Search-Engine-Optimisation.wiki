@@ -141,14 +141,17 @@ docker ps -a<br/>
 docker start Debian (ou id status)<br/>
 docker exec -ti Debian /bin/bash
 
-## Optimiser la sauvegarder du conteneur
+## Sauvegarder l'image
 Quelques lignes sont modifiées dans la base de données MariaDB.<br/>
 Le commit du conteneur et la sauvegarde de l'image ajoute 200Mo à l'image.<br/>
 persistance         latest              beeb2be0d826        40 seconds ago      974MB<br/>
 <none>              <none>              f4e36cb1884b        3 days ago          781MB<br/>
 
-A suivre !<br/>
-Optimiser la sauvegarde des données en utilisant les volumes.
+## Sauvegarder le conteneur
+A suivre : Ajouter la commande pour sauvegarder des volumes.
+
+## Optimiser la sauvegarde avec des volumes
+A suivre : Optimiser la sauvegarde des données en utilisant les volumes.
 
 # Bibliographie
 Le tutoriel Docker du wiki de Vision du web : [Installer et utiliser Docker](https://www.visionduweb.eu/wiki/index.php?title=Ajouter_Docker_sur_GNU_Linux)
