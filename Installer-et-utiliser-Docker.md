@@ -100,9 +100,13 @@ sha256:f4e36cb1884bd396485cffe426908fe3d27af4d8b1f6f95aa41f8057efc22cd0
 Afficher les images disponibles avec la commande : `docker images`<br/>
 La console affiche le message suivant :<br/>
 `REPOSITORY | TAG | IMAGE ID | CREATED | SIZE`<br/>
-`none | none | f4e36cb1884b | 11 days ago | 787MB`
+`none | none | f4e36cb1884b | 11 days ago | 787MB`<br/>
 
-## Entrer dans le shell de l'image importée
+On peut maintenant se connecter à l'image.<br/>
+Des ports peuvent être mis en écoute comme celui du serveur Apache2 ou de MySQL/MariaDB<br/>
+On lance la commande : docker run -d -p 80:80 -p 3306:3306 id-ou-nom
+
+## Entrer dans le shell d'image
 `docker run --name Debian -p 80:80 -t -i f4e36cb1884b /bin/bash`<br/>
 La console affiche le message suivant :<br/>
 `f74baae0d858645a5ffe9a8a0547d822a138aced1cd9bb41f11d58f4bc7cd120`<br/><br/>
