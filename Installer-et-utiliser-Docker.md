@@ -131,24 +131,39 @@ Se connecter au bash : `docker exec -it 405b505825de bash`
 
 ## Arrêter un conteneur
 Arrêter un conteneur Docker quand on a fini de travailler pour ne pas avoir le serveur à l'écoute.<br/>
-docker stop 405b505825de<br/>
+`docker stop 405b505825de`<br/>
 Relancer le conteneur pour à nouveau être en écoute du serveur.<br/>
 Les données sont persistantes.<br/>
-docker start 405b505825de
+`docker start 405b505825de`
 
 ## Redémmarer un conteneur
-docker ps -a<br/>
-docker start Debian (ou id status)<br/>
-docker exec -ti Debian /bin/bash
+`docker ps -a`<br/>
+`docker start Debian (ou id status)`<br/>
+`docker exec -ti Debian /bin/bash`
+
+Vérifier si la commande précédente correspond (Pour les ports qui doivent être en écoute notamment.)<br/>
+
+Stopper le précédent conteneur si en écoute des ports 80 ou 3600<br/>
+`docker stop dolibarr`<br/>
+
+Relancer le conteneur sauvegardé<br/>
+`docker ps -a`<br/>
+`docker run --name Dolibarrok -p 80:80 -t -i dolibarrok /bin/bash`<br/>
+
+Une fois dans le shell du conteneur, démarrer le serveur Apache2 et MySQL/MariaDB.<br/>
+`service apache2 start`<br/>
+`service mysql start`
 
 ## Sauvegarder l'image
 Quelques lignes sont modifiées dans la base de données MariaDB.<br/>
 Le commit du conteneur et la sauvegarde de l'image ajoute 200Mo à l'image.<br/>
-persistance         latest              beeb2be0d826        40 seconds ago      974MB<br/>
-<none>              <none>              f4e36cb1884b        3 days ago          781MB<br/>
+`persistance         latest              beeb2be0d826        40 seconds ago      974MB`<br/>
+`<none>              <none>              f4e36cb1884b        3 days ago          781MB`<br/>
 
 ## Sauvegarder le conteneur
-A suivre : Ajouter la commande pour sauvegarder des volumes.
+Identifier le conteneur à sauvegarder avec `docker ps -a`<br/>
+`docker export e0e99bf04c07 > dolibarr.tgz`<br/>
+`docker import - dolibarrok < dolibarr.tgz`<br/>
 
 ## Optimiser la sauvegarde avec des volumes
 A suivre : Optimiser la sauvegarde des données en utilisant les volumes.
