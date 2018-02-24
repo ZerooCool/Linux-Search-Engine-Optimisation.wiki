@@ -117,11 +117,18 @@ Saisir localhost depuis le navigateur devrait afficher la page d'accueil du serv
 Supprimer l'historique du navigateur permet de rafraîchir la page localhost.<br/>
 
 Sortir du shell de l'image Docker Debian avec exit
+
 ## Entrer à nouveau dans un conteneur
 La commande précédente `docker run --name Debian -p 80:80 -t -i f4e36cb1884b /bin/bash` ne permet plus de relancer le serveur car le nom Debian existe déjà.<br/>
 Utiliser alors `docker ps -a` pour lister les conteneurs<br/>
 Entrer dans le conteneur avec `docker exec -ti <nom ou ID du container> /bin/bash`<br/>
 Ce conteneur a conservé les modifications effectuées sur la base de données.
+
+Vérifier entre docker ps et docker ps -a la commande la mieux adaptée.<br/>
+Vérifier entre /bin/bash et bash, par exemple, la commande la mieux adaptée.<br/>
+Se reconnecter au shell du conteneur pour administrer, démarrer, Apache2 et utiliser cURL.<br/>
+Identifier l'id du conteneur avec `docker ps`<br/>
+Se connecter au bash : `docker exec -it 405b505825de bash`
 
 ## Optimiser la sauvegarder du conteneur
 Quelques lignes sont modifiées dans la base de données MariaDB.<br/>
