@@ -124,11 +124,22 @@ Utiliser alors `docker ps -a` pour lister les conteneurs<br/>
 Entrer dans le conteneur avec `docker exec -ti <nom ou ID du container> /bin/bash`<br/>
 Ce conteneur a conservé les modifications effectuées sur la base de données.
 
-Vérifier entre docker ps et docker ps -a la commande la mieux adaptée.<br/>
-Vérifier entre /bin/bash et bash, par exemple, la commande la mieux adaptée.<br/>
+Vérifier entre /bin/bash et bash, la commande la mieux adaptée.<br/>
+Il semble que /bin/bash soit fonctionnel et adapté, voir si bash uniquement est suffisant ?<br/>
 Se reconnecter au shell du conteneur pour administrer, démarrer, Apache2 et utiliser cURL.<br/>
-Identifier l'id du conteneur avec `docker ps`<br/>
 Se connecter au bash : `docker exec -it 405b505825de bash`
+
+## Arrêter un conteneur
+Arrêter un conteneur Docker quand on a fini de travailler pour ne pas avoir le serveur à l'écoute.<br/>
+docker stop 405b505825de<br/>
+Relancer le conteneur pour à nouveau être en écoute du serveur.<br/>
+Les données sont persistantes.<br/>
+docker start 405b505825de
+
+## Redémmarer un conteneur
+docker ps -a<br/>
+docker start Debian (ou id status)<br/>
+docker exec -ti Debian /bin/bash
 
 ## Optimiser la sauvegarder du conteneur
 Quelques lignes sont modifiées dans la base de données MariaDB.<br/>
